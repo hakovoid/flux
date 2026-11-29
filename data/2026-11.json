@@ -2,6 +2,38 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "b6fba0cee4b5",
+      "title": "Symfony 8.2 est sorti : la version qui supprime du code",
+      "description": "Symfony 8.2.0 est sorti le 28 novembre 2026. Pas de révolution, mais une version qui retire du code : celui que tout le monde finit par écrire à la main. On construit l'application d'inscription d'un meetup, et on croise en chemin 5 nouveautés : la page d'exception, les formulaires par attributs, les sous-commandes console, #[Lock] et le sudo mode. Avec mon avis, leurs limites, et un dépôt à suivre tag par tag.",
+      "link": "https://yoandev.co/symfony-8-2-nouveautes",
+      "pubDate": "2026-11-29T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/symfony-8-2-nouveautes.webp",
+      "type": "blog"
+    },
+    {
+      "id": "97469dbf2539",
+      "title": "Petite histoire du Cambodge",
+      "description": "Du protectorat français aux Khmers rouges qui ont aboli la monnaie et dynamité la Banque nationale, l'histoire du Cambodge racontée à partir du musée Sosoro, d'Oudong et de la Pagode d'argent. Deuxième épisode de mon voyage.",
+      "link": "https://korben.info/cambodge-histoire-protectorat-khmers-rouges.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-11-28T16:17:40.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/cambodge-histoire-protectorat-khmers-rouges/cambodge-histoire-protectorat-khmers-rouges-2.jpg",
+      "type": "blog"
+    },
+    {
       "id": "c40bb157096e",
       "title": "usb-rea - Pour faire du reverse engineering d'appareils USB en quelques clics",
       "description": "Votre gadget USB n'a qu'une appli Windows ? usb-rea capture ce qu'elle lui envoie pendant que vous cliquez, en déduit le protocole et génère un pilote Python pour Linux. Comment ça marche, et ce qui a vraiment été prouvé pour cette alpha.",
