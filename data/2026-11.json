@@ -2,6 +2,144 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "06d1a1224630",
+      "title": "SimCity 2000 en natif sur Mac Silicon, sans Rosetta",
+      "description": "La version Mac de SimCity 2000 vendue par GOG embarque un DOSBox Intel de 2019 qui passe par Rosetta. Avec innoextract et DOSBox Staging, on lance plutôt l'installeur Windows du jeu en natif sur un Mac Apple Silicon. Testé aussi avec Martian Dreams, que GOG ne vend que pour Windows.",
+      "link": "https://korben.info/jeux-dos-gog-mac-dosbox.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-11-30T13:11:13.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/jeux-dos-gog-mac-dosbox/jeux-dos-gog-mac-dosbox-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "99921a93b513",
+      "title": "School of Product 2026 - Comment l'État révolutionne le quotidien des agents publics",
+      "description": "Peut-on faire de bons produits numériques au sein de l'État ? Lors de la School of Product 2026 organisée par OCTO Technology, Camille Cazin, responsable opérationnelle de La Suite numérique à la DINUM, a répondu par l'exemple.",
+      "link": "https://blog.octo.com/school-of-product-2026-comment-letat-revolutionne-le-quotidien-des-agents-publics",
+      "pubDate": "2026-11-30T10:05:46.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2c9720b65f3a",
+      "title": "Thermal Master P3 Lite - la caméra thermique pour smartphone qui va à l'essentiel",
+      "description": "La Thermal Master P3 Lite, lancée fin octobre, est une caméra thermique USB-C pour smartphone moins chère que la P3. Elle garde la résolution de 256 × 192 pixels et 25 images par seconde, mais troque la bague de mise au point contre un objectif fixe à 56° de champ de vision.",
+      "link": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-11-30T09:55:56.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel-1.avif",
+      "type": "blog"
+    },
+    {
+      "id": "0b23f6578d09",
+      "title": "Trois mois de B2Biz : bilan de lancement",
+      "description": "Trois mois après le lancement de B2Biz, je fais le point sur la visibilité de mes publications, le trafic du site et l’évolution de mon audience. Six graphiques montrent la place de LinkedIn et de X, la portée des posts en anglais et les profils qui composent mon réseau LinkedIn. The post Trois mois de B2Biz : bilan de lancement appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/trois-mois-de-b2biz-bilan-de-lancement/",
+      "pubDate": "2026-11-30T08:56:59.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://oliviersauvage.com/wp-content/uploads/2026/11/Visibilite-B2Biz-septembre-novembre-2026.webp",
+      "type": "blog"
+    },
+    {
+      "id": "1330ad79a49d",
+      "title": "GenAI Days Nantes 2026",
+      "description": "Mardi 17 novembre, nous étions quelques commerciaux, consultants et directrice d'agence à nous rendre à la conférence GenAI Days à Nantes, plus précisément à l'Hôtel de Région des Pays de la Loire (rien que ça !)",
+      "link": "https://blog.ippon.fr/2026/11/30/genai-days-nantes-2026/",
+      "pubDate": "2026-11-30T08:42:55.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/11/cover-poster.png",
+      "type": "blog"
+    },
+    {
+      "id": "d7941afe628c",
+      "title": "Kapitsa - Le moteur LLM local super rapide pour Apple Silicon",
+      "description": "Kapitsa lance Claude Code, Codex ou opencode sur un modèle local de votre Mac et décode plus vite que les autres moteurs dans la plupart de ses propres mesures. Lancez-le en --private : par défaut, son serveur écoute tout le réseau, sans clé.",
+      "link": "https://korben.info/kapitsa-inference-llm-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-11-30T07:41:09.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/kapitsa-inference-llm-apple-silicon/kapitsa-inference-llm-apple-silicon-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "69af1357f137",
+      "title": "Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl",
+      "description": "Bae, un fork open source de Toque, remplace l'appli du Monsieur Cuisine Connect de Lidl et en fait un serveur web : n'importe quel téléphone, iPhone compris, lance une recette que le robot enchaîne seul. Ce que ça fait, la sécurité, et le root qu'il faut faire.",
+      "link": "https://korben.info/monsieur-cuisine-connect-bae-cuisine.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-11-30T07:11:58.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/monsieur-cuisine-connect-bae-cuisine/monsieur-cuisine-connect-bae-cuisine-2.webp",
+      "type": "blog"
+    },
+    {
+      "id": "869d3dd89c38",
+      "title": "unkernel - 4 vrais usages pour un Linux en WebAssembly",
+      "description": "unkernel fait tourner le vrai noyau Linux en WebAssembly, dans un onglet ou dans Node, sans hyperviseur ni droits admin. Quatre usages testés sur Mac : le Linux jetable, un outil Linux sur vos fichiers, un serveur joint depuis l'hôte et le SDK JavaScript, avec ce que Docker fait encore mieux.",
+      "link": "https://korben.info/unkernel-linux-webassembly.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-11-30T06:56:01.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/unkernel-linux-webassembly/unkernel-linux-webassembly-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "4c81535d5a6d",
+      "title": "« L'accessibilité n'arrive pas par hasard, elle s'organise » : à la rencontre de Tamara Sredojevic",
+      "description": "Pour Tamara Sredojevic, la parole des personnes concernées est le meilleur argument pour faire avancer l'accessibilité. Formation des juniors, conformité, design neuro-inclusif, IA, art : elle nous a livré un échange sincère et inspirant.",
+      "link": "https://www.elao.com/blog/methodo/voix-de-notre-veille/a-la-rencontre-de-tamara-sredojevic",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "source": "Elao",
+      "sourceUrl": "https://www.elao.com/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://www.elao.com/resized/content/images/blog/2026/methodo/voix-de-notre-veille/a-la-rencontre-de-tamara-sredojevic/thumbnail.jpg/3fd67862ac748476818651e4f7b7bb2b.jpg",
+      "type": "blog"
+    },
+    {
       "id": "b6fba0cee4b5",
       "title": "Symfony 8.2 est sorti : la version qui supprime du code",
       "description": "Symfony 8.2.0 est sorti le 28 novembre 2026. Pas de révolution, mais une version qui retire du code : celui que tout le monde finit par écrire à la main. On construit l'application d'inscription d'un meetup, et on croise en chemin 5 nouveautés : la page d'exception, les formulaires par attributs, les sous-commandes console, #[Lock] et le sudo mode. Avec mon avis, leurs limites, et un dépôt à suivre tag par tag.",
@@ -61,6 +199,21 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3ad327200d05",
+      "title": "Qu'est-ce que je fais en ce moment ?",
+      "description": "Dernière mise à jour : 27 novembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. Hello tout le monde, Je suis content de vous retrouver dans ce nouvel édito ! Car oui, il s'en est passé des choses au mois de novembre. Tout d'abord, la bonne nouvelle, j'ai gagné un des combats qui m'occupe depuis le début de l'année. Une fois encore, je ne peux pas vous en dire plus, désolé mais dès que ce sera possible, ne vous inquiétez pas, je vous ferai un bel article pour tout...",
+      "link": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-11-27T14:35:38.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/now/now-2.png",
       "type": "blog"
     },
     {
