@@ -2,6 +2,76 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "10d2162787d2",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "description": "",
+      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "pubDate": "2026-11-30T22:15:02.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
+      "type": "blog"
+    },
+    {
+      "id": "b87677b6ad67",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "description": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research.",
+      "link": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "pubDate": "2026-11-30T17:00:54.000Z",
+      "source": "Microsoft Research",
+      "sourceUrl": "https://www.microsoft.com/en-us/research/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/ForgottenHidden-BlogHeroFeature-1400x788-1-1024x576.png",
+      "type": "blog"
+    },
+    {
+      "id": "4fa80021a48c",
+      "title": "How agents are reshaping software engineering",
+      "description": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "pubDate": "2026-11-30T17:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
+      "id": "d8ce1ccdf4ac",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "description": "",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "pubDate": "2026-11-30T15:10:01.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+      "type": "blog"
+    },
+    {
+      "id": "a5b261eb143a",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "description": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "pubDate": "2026-11-30T15:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
       "id": "08fba4038b5b",
       "title": "AutoFA: Towards Targeted AI Improvement",
       "description": "",
@@ -41,6 +111,62 @@
         "IA"
       ],
       "image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "c342853d324f",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "pubDate": "2026-11-30T08:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "ed36a6f663dd",
+      "title": "People must remain in control of the future",
+      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "a435f3dde9cf",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "dd1bb0176d0e",
+      "title": "What is an agent harness and why does it matter?",
+      "description": "What is an agent harness and why does it matter?",
+      "link": "https://cohere.com/blog/what-is-an-agent-harness",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/07a4be4ca9d9992abfcd7c9d3e56abf395c789c9-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
       "type": "blog"
     },
     {

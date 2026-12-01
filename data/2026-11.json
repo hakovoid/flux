@@ -2,6 +2,53 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "9f2cc628a50a",
+      "title": "The biggest launch in gaming history has one major flaw...",
+      "description": "",
+      "link": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
+      "pubDate": "2026-11-30T20:34:51.000Z",
+      "source": "Fireship",
+      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "567740738703",
+      "title": "School of Product 2026 - Rester un artisan du produit dans un monde « AI first »",
+      "description": "Louise Gazeau partage son expérience de l’IA dans son métier de Product Designer : si elle permet de déléguer les tâches fastidieuses, elle peut aussi nous faire perdre notre attention, notre capacité à réfléchir et notre vision produit. Elle invite à préserver ce qui fait notre savoir-faire : comprendre, créer et décider.",
+      "link": "https://blog.octo.com/school-of-product-2026-rester-un-artisan-du-produit-dans-un-monde-ai-first",
+      "pubDate": "2026-11-30T16:37:02.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8b47bb4d9da0",
+      "title": "Win4Wine - Le menu Démarrer de XP revient sous Linux",
+      "description": "Win4Wine fait tourner le vrai explorer.exe de Windows XP comme bureau d'une Debian 13 et habille aussi les applis Linux. Quelle ISO il faut, le repli ReactOS, et pourquoi on l'essaie dans une VM.",
+      "link": "https://korben.info/debian-skin-windows-xp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-11-30T16:09:57.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/debian-skin-windows-xp/debian-skin-windows-xp-1.png",
+      "type": "blog"
+    },
+    {
       "id": "06d1a1224630",
       "title": "SimCity 2000 en natif sur Mac Silicon, sans Rosetta",
       "description": "La version Mac de SimCity 2000 vendue par GOG embarque un DOSBox Intel de 2019 qui passe par Rosetta. Avec innoextract et DOSBox Staging, on lance plutôt l'installeur Windows du jeu en natif sur un Mac Apple Silicon. Testé aussi avec Martian Dreams, que GOG ne vend que pour Windows.",
@@ -137,6 +184,38 @@
         "Web"
       ],
       "image": "https://www.elao.com/resized/content/images/blog/2026/methodo/voix-de-notre-veille/a-la-rencontre-de-tamara-sredojevic/thumbnail.jpg/3fd67862ac748476818651e4f7b7bb2b.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "d753f9c81a79",
+      "title": "Shooot : des agents ont codé mon outil de capture macOS pendant que je rangeais du bois",
+      "description": "CleanShot X et Screen Studio sont excellents, mais payants. J'ai confié à des agents la construction d'une alternative native, gratuite et 100 % locale, dans un langage que je ne connais pas.",
+      "link": "https://yoandev.co/shooot-capture-macos-agents",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/shooot-capture-macos-agents.webp",
+      "type": "blog"
+    },
+    {
+      "id": "b91ba28c8a30",
+      "title": "IA locale - Ollama, LM Studio, llama.cpp et votre machine",
+      "description": "Faire tourner une IA en local se joue d'abord sur la mémoire : ce qu'un Mac à mémoire unifiée ou un PC avec sa VRAM peut charger, et à quelle vitesse. Puis Ollama, LM Studio et llama.cpp, leurs installations, leurs licences, et comment vérifier que le modèle tourne bien sur le GPU, et chez vous.",
+      "link": "https://korben.info/ia-locale-ollama-lm-studio-llama-cpp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-11-29T16:57:26.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/ia-locale-ollama-lm-studio-llama-cpp/ia-locale-ollama-lm-studio-llama-cpp-1.jpg",
       "type": "blog"
     },
     {
@@ -1094,6 +1173,21 @@
         "Web"
       ],
       "image": "https://korben.info/signal-bloque-captures-ecran-ia/signal-bloque-captures-ecran-ia-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "05a51469d8a8",
+      "title": "Formations 2027 : découvrez le nouveau calendrier Makina Corpus Formation",
+      "description": "Le calen­drier des forma­tions 2027 est dispo­nible ! Déve­lop­pe­ment web, Python, SIG, carto­gra­phie, data science, acces­si­bi­lité numé­rique : prépa­rez dès main­te­nant la montée en compé­tences de vos équipes grâce à nos forma­tions aux tech­no­lo­gies open source.",
+      "link": "https://makina-corpus.com/formation/formations-2027-decouvrez-le-nouveau-calendrier-makina-corpus-formation",
+      "pubDate": "2026-11-20T10:10:55.000Z",
+      "source": "Makina Corpus",
+      "sourceUrl": "https://makina-corpus.com/rss",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://makina-corpus.com/sites/default/files/2026-03/Capture%20d%E2%80%99%C3%A9cran%20du%202026-03-20%2016-46-44.png",
       "type": "blog"
     },
     {

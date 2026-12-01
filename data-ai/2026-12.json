@@ -1,0 +1,89 @@
+{
+  "month": "2026-12",
+  "articles": [
+    {
+      "id": "44bff40c9fe9",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "description": "",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "pubDate": "2026-12-01T17:01:46.000Z",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+      "type": "blog"
+    },
+    {
+      "id": "8865f1872d6a",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "pubDate": "2026-12-01T16:58:29.000Z",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0578a492dd71",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "pubDate": "2026-12-01T16:30:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "4429878c784d",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "description": "",
+      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "pubDate": "2026-12-01T15:56:55.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+      "type": "blog"
+    },
+    {
+      "id": "167cc122864d",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "description": "",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "pubDate": "2026-12-01T15:50:26.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+      "type": "blog"
+    },
+    {
+      "id": "f4a660aad11c",
+      "title": "Voxtral Transcribe 3: Under the hood.",
+      "description": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+      "link": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+      "pubDate": "2026-12-01T12:00:23.000Z",
+      "source": "Mistral AI",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "type": "blog"
+    }
+  ]
+}
