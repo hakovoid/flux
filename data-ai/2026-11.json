@@ -730,6 +730,20 @@
       "type": "blog"
     },
     {
+      "id": "038b605491b0",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "description": "",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "pubDate": "2026-11-18T21:35:43.000Z",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+      "type": "blog"
+    },
+    {
       "id": "f0b81ce3c146",
       "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
       "description": "",
