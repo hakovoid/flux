@@ -170,6 +170,20 @@
       "type": "blog"
     },
     {
+      "id": "edaed740a369",
+      "title": "Evaluating agents entirely on the Hub",
+      "description": "",
+      "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "pubDate": "2026-11-28T00:00:00.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png",
+      "type": "blog"
+    },
+    {
       "id": "c2bd79531046",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "description": "",

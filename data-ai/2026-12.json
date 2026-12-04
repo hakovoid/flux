@@ -2,6 +2,160 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "5eca8860eaeb",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "description": "",
+      "link": "https://huggingface.co/blog/qwen4",
+      "pubDate": "2026-12-04T00:00:00.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "type": "blog"
+    },
+    {
+      "id": "75e5dd0c4a7c",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "pubDate": "2026-12-03T18:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
+      "id": "d6b6a32a1b44",
+      "title": "The latest AI news we announced in November 2026",
+      "description": "Here are Google’s latest AI updates from November 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "pubDate": "2026-12-03T17:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
+      "id": "c86dc9c84cf7",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "description": "",
+      "link": "https://huggingface.co/blog/allenai/molmo3",
+      "pubDate": "2026-12-03T15:55:32.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+      "type": "blog"
+    },
+    {
+      "id": "4cb875fa8c03",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "pubDate": "2026-12-03T14:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "3a538bff3816",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "description": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "pubDate": "2026-12-03T14:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
+      "id": "1ccb733e36ad",
+      "title": "Introducing Mistral Crash Dynamics.",
+      "description": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+      "link": "https://mistral.ai/news/mistral-crash-dynamics",
+      "pubDate": "2026-12-03T12:00:09.000Z",
+      "source": "Mistral AI",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
+      "type": "blog"
+    },
+    {
+      "id": "945434b71ed2",
+      "title": "How we measure alignment",
+      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "pubDate": "2026-12-03T12:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "3e66faa090f5",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "link": "https://openai.com/business/customer-stories/pillsbury",
+      "pubDate": "2026-12-03T08:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "cbe7fe7c43bf",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "description": "",
+      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "pubDate": "2026-12-03T05:01:31.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+      "type": "blog"
+    },
+    {
+      "id": "e54294d7c674",
+      "title": "Looking back on the 2026 midterms",
+      "description": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "link": "https://www.anthropic.com/research/2026-midterms",
+      "pubDate": "2026-12-03T00:00:00.000Z",
+      "source": "Anthropic Research",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://assets.claude.com/6433c2cfcdadb579a375a8205c95d0d3d6939513.jpg",
+      "type": "blog"
+    },
+    {
       "id": "b29cd02dde08",
       "title": "The demand for frontier intelligence",
       "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -83,6 +237,20 @@
         "IA"
       ],
       "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "type": "blog"
+    },
+    {
+      "id": "5bd1befd09e0",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "pubDate": "2026-12-02T08:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&amp;h=900&amp;fit=fill",
       "type": "blog"
     },
     {
@@ -195,6 +363,20 @@
         "IA"
       ],
       "image": "https://cdn.sanity.io/images/chol0sk5/production/00eb3e0c8c47f0d0ab55a7209806adf35030a83a-2400x1260.png",
+      "type": "blog"
+    },
+    {
+      "id": "f059aa0bec0f",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "description": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "pubDate": "2026-12-02T00:00:00.000Z",
+      "source": "Anthropic News",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
       "type": "blog"
     },
     {

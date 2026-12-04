@@ -2,6 +2,258 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "696c82c2ebc4",
+      "title": "#364.exe - Strapi: Du JavaScript partout au content agent, la mutation continue par Julien Wittouck",
+      "description": "Pour l'épisode #364 je recevais Pierre Burgy. On en débrief avec Julien. 🎙️ Soutenez le podcast If This Then Dev ! 🎙️ Chaque contribution aide à maintenir et améliorer nos épisodes. Cliquez ici pour nous soutenir sur Tipeee 🙏 Retrouvez toutes les expertises de tous les experts et expertes passées dans IFTTD directement dans votre IDE avec le MCP IFTTD ! Archives | Site | Boutique | TikTok | Discord | LinkedIn | Instagram | Youtube | Twitch | Hébergé par Audiomeans. Visitez…",
+      "link": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/364-2032a642184b",
+      "pubDate": "2026-12-04T04:00:17.000Z",
+      "source": "IFTTD - If This Then Dev",
+      "sourceUrl": "https://feeds.audiomeans.fr/feed/03d88297-85c1-475f-a491-a6c7a443ffca.xml",
+      "categories": [
+        "Programmation",
+        "IA",
+        "Web"
+      ],
+      "image": "https://static.audiomeans.fr/img/podcast/b0f6c0ee-41d3-4406-9d0c-7ef45174c4b8.jpg",
+      "type": "podcast",
+      "audioUrl": "https://audio.audiomeans.fr/file/eiYNOubrDD/6d409b97-430b-4404-98b2-2032a642184b.mp3?_=1796302817",
+      "duration": "12:44"
+    },
+    {
+      "id": "b27880e99c3a",
+      "title": "Quand les agents réalisent de plus en plus, comment l'équipe doit-elle évoluer ?",
+      "description": "Quand des agents réalisent de plus en plus, l'équipe doit changer de forme : assistance, délégation bornée ou orchestration. Quatre garanties ne bougent pas, seul change celui qui les porte. Des rôles prennent du poids, d'autres apparaissent, et un flux ne descend pas sous deux personnes. Les questions à poser avant de changer de modèle.",
+      "link": "https://blog.octo.com/quand-les-agents-realisent-de-plus-en-plus-comment-lequipe-doit-elle-evoluer",
+      "pubDate": "2026-12-03T16:56:25.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "832839e19d59",
+      "title": "InvisiSpeech - Pour parler à une IA sans bruit",
+      "description": "Des chercheurs de l'ETH Zurich ont mis au point un capteur de 4,5 g, clipsé contre une molaire, qui lit les mots qu'on articule avec la langue sans son audible pour commander une IA. Ce qu'il réussit déjà, et pourquoi ce n'est pas encore un produit.",
+      "link": "https://korben.info/invisispeech-puce-dentaire-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-03T13:46:41.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_10302862694258853515_hu_5cfb20621dda20d0.webp",
+      "type": "blog"
+    },
+    {
+      "id": "6b1271916a11",
+      "title": "PeerTube v9 - Activez plusieurs nœuds pour tenir la charge",
+      "description": "PeerTube v9 peut lancer des processus secondaires pour soulager une instance très chargée, à condition de passer au stockage objet. Pour les autres, étiquettes IA, Studio, ménage des fichiers et correctifs de sécurité.",
+      "link": "https://korben.info/peertube-v9.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-03T13:28:39.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/peertube-v9/peertube-v9-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "65a88983a509",
+      "title": "School of Product 2026_L’intelligence de créer, le goût de choisir ",
+      "description": "",
+      "link": "https://blog.octo.com/school-of-product-2026_lintelligence-de-creer-le-gout-de-choisir",
+      "pubDate": "2026-12-03T13:23:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "40acfd9832fc",
+      "title": "Un escroc du phishing trahi par son propre logiciel cracké",
+      "description": "KELA a remonté jusqu'à l'un des opérateurs d'une campagne de phishing qui imite plus de 170 banques américaines. D'après l'entreprise, ce sont ses propres PC, infectés par des infostealers dont deux fois via un logiciel de spam cracké, qui l'ont trahi.",
+      "link": "https://korben.info/operateur-phishing-infecte-son-propre-pc.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-03T13:14:43.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/operateur-phishing-infecte-son-propre-pc/operateur-phishing-infecte-son-propre-pc-1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "4d3d70b2cb64",
+      "title": "HakiOS - Pour faire démarrer un vrai iOS sur un smartphone Android",
+      "description": "HakiOS fait démarrer iOS sur des smartphones Android à puce Snapdragon, en RAM, jusqu'à iOS 27.2. Ce que le code fait vraiment, ce que les vidéos qui tournent ajoutent sans preuve, et comment regarder par vous-même.",
+      "link": "https://korben.info/hakios-ios-android-poco.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-03T13:01:56.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/hakios-ios-android-poco/hakios-ios-android-poco-1.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "8b5042a7316a",
+      "title": "Tous les vieux guides d'interface rétro réunis sur un seul site !",
+      "description": "Marcin Wichary a rassemblé les guides de style d'interface de la Lisa de 1980 jusqu'aux sites actuels d'Apple, d'Android et de Windows, en PDF, visionneuses Internet Archive et miroirs de minisites. Les pépites à ouvrir en premier, et l'archive complète de 5 Go.",
+      "link": "https://korben.info/guides-style-interface-wichary.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-03T12:11:51.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/guides-style-interface-wichary/guides-style-interface-wichary-1.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "7219d0e83c40",
+      "title": "La PlayStation en Lego démarre enfin pour de vrai !",
+      "description": "BrickStation glisse un Raspberry Pi Zero 2 W à la place d'un bac du set Lego PlayStation : bouton Power qui allume, faux bruit de lecteur, jeux PS1 sur microSD. Ce que fait le kit, ce qu'il coûte avec le set, et pourquoi son délai reste une promesse.",
+      "link": "https://korben.info/brickstation-playstation-lego.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-03T11:55:57.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/brickstation-playstation-lego/brickstation-playstation-lego-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "f9dfbb78fb82",
+      "title": "School of Product 2026 : Parcoursup, CAF, France Travail... quand les algorithmes décident pour nous",
+      "description": "Quand on pense algorithme, on pense assez spontanément à Tinder, aux recommandations de Netflix ou à notre fil d'actualité Instagram. Mais que se passe-t-il lorsque ces algorithmes servent à orienter des étudiants, à attribuer des aides sociales ou à sélectionner des dossiers à contrôler ?",
+      "link": "https://blog.octo.com/octo-article-de-blog-27",
+      "pubDate": "2026-12-03T11:44:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e05263176970",
+      "title": "Mon blog Hugo sur AT Protocol : ce que l'article de Julien ne vous dit pas",
+      "description": "TL;DR Ce blog est maintenant publié sur AT Protocol (le protocole de Bluesky) via le format standard.site, grâce à la CLI sequoia. Je me suis basé sur l’excellent article de mon copain Julien Wittouck, que je vous conseille de lire en premier, car je ne vais pas tout redire. Un blog WordPress démarré en 2010, migré sur Hugo en 2021, c’est 16 ans de dette technique et quelques petits pièges que Julien n’a pas eus. Et comme je n’avais pas envie de taper sequoia publish à chaque article (ni de…",
+      "link": "https://blog.zwindler.fr/2026/12/03/blog-at-protocol-standard-site-sequoia/",
+      "pubDate": "2026-12-03T11:00:00.000Z",
+      "source": "Zwindler's Reflection",
+      "sourceUrl": "https://blog.zwindler.fr/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "Programmation"
+      ],
+      "image": "https://blog.zwindler.fr/2026/12/standard-reader-zwindler.webp",
+      "type": "blog"
+    },
+    {
+      "id": "6665a3d10985",
+      "title": "Où est passée l'émancipation du numérique ?",
+      "description": "Ca fait 46 ans que je m’intéresse à l’informatique (oui, ça m’a pris tôt, j’avais 14 ans). Et il y a vraiment eu deux visions qui m’ont formaté au fil du temps, mais surtout au début. La première, c’était celle de Steve Jobs, à l’époque où il était influencé par son associé Steve Wozniak (créateur des Apple 1 et 2), quand il disait que le vélo était une invention de l’homme qui lui permettait d’aller plus loin, plus vite, avec un moindre effort, et qu’en ce sens, le micro-ordinateur était une…",
+      "link": "https://standblog.org/blog/post/2026/12/03/Ou-est-passee-l-emancipation-du-numerique",
+      "pubDate": "2026-12-03T10:53:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": "https://standblog.org/dc-blog/public/2026/.Steve_Jobs_sur_fond_de_Jobs_et_Wozniak_jeunes_m.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "78acc19676a6",
+      "title": "Vous venez de cliquer sur un lien de phishing, quoi faire maintenant ? #sponso",
+      "description": "Après un clic sur un lien de phishing, il faut cesser toute saisie, fermer le navigateur, couper le réseau en cas de téléchargement suspect, lancer un scan antivirus complet, puis changer les mots de passe en commençant par l'email. L'activation de la 2FA et le signalement à la banque complètent la marche à suivre.",
+      "link": "https://korben.info/vous-venez-de-cliquer-sur-un-lien-de-phishing.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-03T09:58:37.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/vous-venez-de-cliquer-sur-un-lien-de-phishing/vous-venez-de-cliquer-sur-un-lien-de-phishing-2.webp",
+      "type": "blog"
+    },
+    {
+      "id": "932d50a4ddb1",
+      "title": "Le mode worker de FrankenPHP sur une vieille API PHP : les deux verrous à lever avant la bascule",
+      "description": "Le 23 novembre, Benjamin Eberlei, fondateur de Tideways, a publié ZTS is the future of PHP. Sa conclusion : PHP compilé en mode thread-safe (ZTS) devrait devenir la norme, et les images Docker officielles ont déjà franchi le pas : depuis PHP 8.6, elles sont construites en ZTS par défaut (docker-library/php#1686). Je suis d'accord. Et en le lisant, j'ai repensé à ce que ZTS m'a coûté cet été, très concrètement, sur l'API d'un site de statistiques de basket. Le résultat d'abord, puisque c'est lui…",
+      "link": "https://jolicode.com/blog/le-mode-worker-de-frankenphp-sur-une-vieille-api-php-les-deux-verrous-a-lever-avant-la-bascule",
+      "pubDate": "2026-12-03T08:42:00.000Z",
+      "source": "JoliCode",
+      "sourceUrl": "https://jolicode.com/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://jolicode.com//media/original/2026/frankenphp/canary.fr.svg",
+      "type": "blog"
+    },
+    {
+      "id": "0f48e4f71347",
+      "title": "Spirited Drive - C'est le moment de ressortir votre CD de Need for Speed",
+      "description": "Spirited Drive fait tourner The Need for Speed Special Edition de 1996 en natif sur Mac, Windows et Linux, en trois modes dont un Restomod avec météo, nuit et la piste lunaire jamais sortie sur PC. Il faut son propre CD, et pour l'instant le bon pressage.",
+      "link": "https://korben.info/need-for-speed-se-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-03T08:38:01.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/need-for-speed-se-natif/need-for-speed-se-natif-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "ae9a4c260b14",
+      "title": "Back to basics : une introduction aux certificats",
+      "description": "Photo de Ahmet Safa Türkyılmaz sur Unsplash Résumé Je travaille depuis maintenant pratiquement un an pour Teralab autour de l’identité numérique décentralisée. J’aimerais faire une série d’articles à propos de ce sujet, mais je me suis aperçu dernièrement que les certificats que nous côtoyons tous les jours dans notre navigateur peuvent rester totalement inconnus pour certains. Je vous propose donc cet article, une remise à niveau pratique :",
+      "link": "https://david.drugeon-hamon.bzh/blog/2026/11/back-to-basics-certificats/",
+      "pubDate": "2026-12-03T00:00:00.000Z",
+      "source": "David Drugeon-Hamon",
+      "sourceUrl": "https://david.drugeon-hamon.bzh/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": "https://david.drugeon-hamon.bzh/blog/2026/11/back-to-basics-certificats/banner.avif",
+      "type": "blog"
+    },
+    {
       "id": "7e70459c48ba",
       "title": "School of Product 2026 : Le pari AI de Zefir, ce qui a vraiment changé",
       "description": "Chloé Lemarié, Senior PM, raconte l’implémentation de l’IA chez Zefir, ce qui a marché, ce qui a échoué, et l’évolution de son métier de Product Manager.",
