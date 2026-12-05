@@ -2,6 +2,34 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "7dd96501f27b",
+      "title": "Expanding AI access for California’s public servants",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "pubDate": "2026-12-04T16:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "4d233fcb8e86",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "description": "",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "pubDate": "2026-12-04T15:30:06.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+      "type": "blog"
+    },
+    {
       "id": "5eca8860eaeb",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "description": "",
@@ -13,6 +41,62 @@
         "IA"
       ],
       "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "type": "blog"
+    },
+    {
+      "id": "d5586bff1aad",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "pubDate": "2026-12-04T00:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "a01aee818330",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "description": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "pubDate": "2026-12-04T00:00:00.000Z",
+      "source": "Anthropic Research",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+      "type": "blog"
+    },
+    {
+      "id": "954ca61f981e",
+      "title": "The Cohere effect: researchers shape AI's understanding of humanity",
+      "description": "The Cohere effect: researchers shape AI's understanding of humanity",
+      "link": "https://cohere.com/blog/the-cohere-effect",
+      "pubDate": "2026-12-04T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/3a5488bf4317da6cbf6ab2e4de69593b7430a488-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "44788ba3f16a",
+      "title": "Sovereign AI in Germany",
+      "description": "Learn why sovereign AI matters for German enterprises, how regulations shape AI adoption, and how Cohere enables greater control over AI deployment.",
+      "link": "https://cohere.com/blog/sovereign-ai-in-germany",
+      "pubDate": "2026-12-04T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/a08b18d89194fae23d98328e10a4114990f7dfa5-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
       "type": "blog"
     },
     {
