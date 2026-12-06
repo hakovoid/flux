@@ -2,6 +2,34 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "4f74d0be6288",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "pubDate": "2026-12-05T09:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "4dc1b7a8c050",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "description": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "pubDate": "2026-12-05T00:00:00.000Z",
+      "source": "Anthropic News",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "type": "blog"
+    },
+    {
       "id": "7dd96501f27b",
       "title": "Expanding AI access for California’s public servants",
       "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",

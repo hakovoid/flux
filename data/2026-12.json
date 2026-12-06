@@ -2,6 +2,98 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "ba0214f16e3c",
+      "title": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
+      "description": "OpenD2K refait tourner Dune 2000 nativement sur Windows, Mac, Linux, Android et iPhone, avec les règles d'origine, un 2D modernisé, un mode 3D et du multi en coop. Il faut juste apporter les fichiers du jeu.",
+      "link": "https://korben.info/opend2k-dune-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-06T10:25:25.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/opend2k-dune-2000/opend2k-dune-2000-1.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "c55d24cb6c43",
+      "title": "Au revoir, OCTO !",
+      "description": "Ceci est un billet LinkedIn que j’ai posté vendredi pour annoncer mon départ d’OCTO : OCTO Technology est une boite magnifique, peuplée de gens brillants, unis par une culture d’entreprise hors paire. Et j’ai décidé de la quitter. Je ne vous cache pas que ça n’a pas été une décision facile. Mais bon, j’y suis rentré il y a 3 ans et demi pour faire de la sustainability (en gros du développement durable) dans une petite équipe à qui, à l’époque, on ne demandait pas de facturer des clients, ce qui…",
+      "link": "https://standblog.org/blog/post/2026/12/06/Au-revoir-OCTO",
+      "pubDate": "2026-12-06T10:16:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": "https://standblog.org/dc-blog/public/2026/.Tristan_depart_OCTO_m.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "215fa951edff",
+      "title": "Il achète un routeur 5G d'occasion qui ouvre son réseau sur le Tailscale d'un inconnu",
+      "description": "Un Telstra 5G Modem 2 revendu « débloqué » est arrivé déjà inscrit au réseau Tailscale d'un inconnu, nommé d'après son acheteur, avec un shell root sans mot de passe dans le firmware. Ce qu'il permettait, ce qu'on ignore, et quoi vérifier si vous en avez un.",
+      "link": "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-06T09:36:48.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale/routeur-5g-occasion-porte-derobee-tailscale-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "8520630f7ad6",
+      "title": "Le code de Left 4 Dead 2 fuite, et son ancêtre avec",
+      "description": "Le code source de Left 4 Dead 2 a fuité, moins d'une semaine après Portal 2, avec des fichiers présentés comme ceux du tout premier Terror Strike. Ce que montrent vraiment les captures, pourquoi Terror Strike n'est pas une découverte, et ce qu'il faut retenir si vous jouez encore en ligne.",
+      "link": "https://korben.info/left-4-dead-2-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-06T08:46:42.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/left-4-dead-2-code-source-fuite/left-4-dead-2-code-source-fuite-1.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "21651e28bf90",
+      "title": "Au-delà du « livre bleu » : le défi des processus métier distribués",
+      "description": "Si le Domain-Driven Design (DDD) fait partie de vos approches pour explorer un problème, tant sur le plan organisationnel que sur celui de la conception logicielle, il existe un sujet qui mérite d’être approfondi et qui n’est pas explicitement traité dans le célèbre « livre bleu » d’Eric Evans : la coordination des processus métier.",
+      "link": "https://blog.octo.com/au-dela-du-livre-bleu--le-defi-des-processus-metier-distribues",
+      "pubDate": "2026-12-06T07:54:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9edb1c2b269f",
+      "title": "Chrome bloquera les autorités en P-256",
+      "description": "Le 15 mars 2027, Chrome refusera les sites dont la chaîne de certificats passe par une autorité à clé ECDSA P-256. Qui est concerné, comment tester votre site en une commande ou avec p256.fr, et ce que valent l'alerte de Mozilla et la rumeur relayée par Schneier.",
+      "link": "https://korben.info/chrome-certificats-p256.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-05T14:09:25.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/chrome-certificats-p256/chrome-certificats-p256-1.png",
+      "type": "blog"
+    },
+    {
       "id": "d02ab1a470b6",
       "title": "101 façons de déployer Kubernetes : 140 solutions et des stars qui se mettent à jour toutes seules",
       "description": "Intro Petit point d’étape sur un autre de mes nombreux side projects : “101 ways to deploy Kubernetes”. Fin mars, j’avais 125 solutions… aujourd’hui : 140 ! 101-ways-to-deploy-kubernetes Note : si vous n’avez pas suivi les épisodes précédents : 93 façons de déployer Kubernetes - le Google Sheet original 101 façons de déployer Kubernetes (v2) - passage sur GitHub Une nouvelle UI pour explorer les 118+ solutions - l’appli Astro + Tailwind 125 solutions, des PRs communautaires et une UI qui…",
