@@ -2,6 +2,128 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "7aa04c353a18",
+      "title": "z86 - Le Pentium Pro est de retour sur FPGA",
+      "description": "nand2mario a écrit de zéro un x86 classe Pentium Pro qui démarre Windows NT 4 et fait tourner Quake sur FPGA. Ce qu'il vaut, et comment l'essayer.",
+      "link": "https://korben.info/pentium-pro-fpga-z86.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-07T13:21:56.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/pentium-pro-fpga-z86/pentium-pro-fpga-z86-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "bf51e8f44322",
+      "title": "Faille Exchange exploitée dans OWA - La parade et son piège",
+      "description": "Une faille XSS d'OWA, déjà exploitée, touche tous les Exchange SE et n'a pas de correctif. Microsoft ressort la parade de mai, via EEMS ou EOMT, mais l'outil EOMT peut sauter un serveur à jour sans le protéger. Exchange 2016 et 2019, eux, n'auront rien.",
+      "link": "https://korben.info/exchange-zero-day-owa-mitigation.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-07T13:09:53.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/exchange-zero-day-owa-mitigation/exchange-zero-day-owa-mitigation-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "920416ccae2b",
+      "title": "Synaptics tente de tuer Vino, le pilote libre pour DisplayLink",
+      "description": "Menacé par Synaptics, Mike Lothian a remis son pilote DisplayLink libre Vino sur GitHub, sans les deux morceaux visés. Sans engagement écrit d'ici le 18 décembre, il demandera à l'office britannique des brevets un avis sur leur validité.",
+      "link": "https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-07T12:52:31.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets/vino-pilote-displaylink-rust-synaptics-brevets-1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "2c3b142908dd",
+      "title": "D'un Design Sprint à une organisation Produit : l'aventure Louis Vuitton",
+      "description": "Comment Louis Vuitton a créé une organisation Produit à partir d’un Design Sprint, en conciliant agilité, impact et scale.",
+      "link": "https://blog.octo.com/dun-design-sprint-a-une-organisation-produit--laventure-louis-vuitton",
+      "pubDate": "2026-12-07T11:25:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "7462533903bd",
+      "title": "Télé Hisense - Le mouchard qui écoute ce que vous regardez",
+      "description": "Sur une télé Hisense sous VIDAA, un module de la régie Nexxen relève l'empreinte du son toutes les 2,7 secondes, même pub perso coupée. La case à décocher.",
+      "link": "https://korben.info/hisense-vidaa-acr-nexxen.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-07T08:34:30.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/hisense-vidaa-acr-nexxen/hisense-vidaa-acr-nexxen-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "ab410d1cc9a3",
+      "title": "Zimbra - Changer de mot de passe ne ferme pas la porte",
+      "description": "Rapid7 détaille neuf failles Zimbra, cinq sans correctif public listé, dont une délégation loginAs qui survit au changement de mot de passe. Son tracker documente aussi une faille OnlyOffice notée 9,8 que la 10.1.22 ne bloque pas toujours. Ce qu'il faut vérifier sur votre serveur.",
+      "link": "https://korben.info/zimbra-failles-boites-mail.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-07T08:21:29.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/zimbra-failles-boites-mail/zimbra-failles-boites-mail-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "6a6ab6aab1cb",
+      "title": "Arthur, développeur chez Elao",
+      "description": "",
+      "link": "https://www.elao.com/blog/elao/arthur-developpeur",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "source": "Elao",
+      "sourceUrl": "https://www.elao.com/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://www.elao.com/resized/content/images/blog/2026/itw-afarrugia/bg-interview-afarugia.jpg/2b45cb53ab61ef9e818b954564312539.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "103a894f0606",
+      "title": "Laya AI, un \"system one decision model\" open source",
+      "description": "Il y a quelque temps, on a beaucoup parlé de Jev, un modèle d’intelligence artificielle qui permet de prendre des décisions, rapidement et à faible coût, au lieu de générer du texte. Je me suis intéressé à ce type de modèle dans le cadre d’un projet que je développe. Bien que le modèle soit peu coûteux, j’ai cherché une alternative libre et surtout exécutable en local pour faire mes premiers tests. Après quelques recherches, j’ai porté mon attention sur Laya AI.",
+      "link": "https://www.jdecool.fr/blog/2026/12/07/laya-ai-un-system-one-decision-model-open-source-comme-alternative-locale-a-jev.html",
+      "pubDate": "2026-12-06T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://www.jdecool.fr/img/jdecool.jpg",
+      "type": "blog"
+    },
+    {
       "id": "ba0214f16e3c",
       "title": "OpenD2K - Jouez à Dune 2000 comme en 1998, sur Mac, Linux et mobile",
       "description": "OpenD2K refait tourner Dune 2000 nativement sur Windows, Mac, Linux, Android et iPhone, avec les règles d'origine, un 2D modernisé, un mode 3D et du multi en coop. Il faut juste apporter les fichiers du jeu.",
@@ -79,6 +201,23 @@
       "type": "blog"
     },
     {
+      "id": "06b7e43d6e07",
+      "title": "Obsidian au centre, des bots autour : mon setup d'agents avec Orca, Claude Code et Tailscale",
+      "description": "Onze bots Claude gravitent autour de mon second cerveau Obsidian : ils le lisent pour comprendre et l'alimentent pour se souvenir. Ils proposent, je décide. Le pro sur le Mac aux heures de bureau, le perso sur un VPS, Tailscale pour relier le tout.",
+      "link": "https://yoandev.co/mon-setup-agents-orca-mac-vps",
+      "pubDate": "2026-12-06T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/mon-setup-agents-orca-mac-vps.webp",
+      "type": "blog"
+    },
+    {
       "id": "9edb1c2b269f",
       "title": "Chrome bloquera les autorités en P-256",
       "description": "Le 15 mars 2027, Chrome refusera les sites dont la chaîne de certificats passe par une autorité à clé ECDSA P-256. Qui est concerné, comment tester votre site en une commande ou avec p256.fr, et ce que valent l'alerte de Mozilla et la rumeur relayée par Schneier.",
@@ -91,6 +230,21 @@
         "Web"
       ],
       "image": "https://korben.info/chrome-certificats-p256/chrome-certificats-p256-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "519f0816fe96",
+      "title": "Face aux IA",
+      "description": "Votre entreprise propose des contenus ou des services sur le web ou sur mobile. Mais (il y a toujours un « mais »), les indicateurs métiers ne sont pas bons. Les utilisateur·ices ne font pas ce que vous voudriez. Ou pas comme vous le voudriez. Comment savoir ce qui cloche ? Vous avez besoin d’une analyse. Lire la suite rédigés en français. ce flux.",
+      "link": "https://www.24joursdeweb.fr/2026/face-aux-ia-l-art-tres-humain-de-la-friction-utile",
+      "pubDate": "2026-12-04T23:00:00.000Z",
+      "source": "Boris Schapira",
+      "sourceUrl": "https://boris.schapira.dev/feed.xml",
+      "categories": [
+        "Web",
+        "Programmation"
+      ],
+      "image": "https://www.24joursdeweb.fr/media/pages/2026/face-aux-ia-l-art-tres-humain-de-la-friction-utile/7d96831b4c-1796071333/article-face-aux-ia-l-art-tres-humain-de-la-friction-utile.png",
       "type": "blog"
     },
     {
@@ -598,6 +752,21 @@
         "IA"
       ],
       "image": "https://philippart-s.github.io/blog/2026-12-02-java-and-ai-part6/cover.png",
+      "type": "blog"
+    },
+    {
+      "id": "743a3b916f7c",
+      "title": "Ne pas tout relire ne veut pas dire ne plus rien relire",
+      "description": "La grande question du moment: avec l’IA, faut-il encore faire des revues de code humaines et manuelles? Beaucoup répondront que non. Mais personnellement, je ne serais pas aussi catégorique.",
+      "link": "https://www.jdecool.fr/blog/2026/12/02/ne-pas-tout-relire-ne-veut-pas-dire-ne-plus-rien-relire.html",
+      "pubDate": "2026-12-01T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://www.jdecool.fr/img/jdecool.jpg",
       "type": "blog"
     },
     {

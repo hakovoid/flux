@@ -2,6 +2,20 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "e0e03f224727",
+      "title": "Introducing Transcribe 2 — the new frontier for open-weight speech recognition",
+      "description": "More accurate, nuanced audio transcription that runs wherever you need it. Now available in Nano for greater speed and flexibility.",
+      "link": "https://cohere.com/blog/transcribe-2",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+      "type": "blog"
+    },
+    {
       "id": "4f74d0be6288",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",

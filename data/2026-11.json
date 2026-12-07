@@ -204,6 +204,21 @@
       "type": "blog"
     },
     {
+      "id": "a0f573696adf",
+      "title": "La valeur de l'humain",
+      "description": "Dans son dernier édito de newsletter Opquast1, Élie Sloïm dresse un constat désabusé sur ces trois dernières décennies passées à évangéliser sur les bonnes pratiques du web. J’aime beaucoup Opquast. J’ai contribué à ma petite hauteur au référentiel, je me suis certifié (deux fois) et j’utilise les outils et préceptes depuis une quinzaine d’année pour améliorer la qualité des contenus et services de mes clients. Comme Élie, j’ai souvent le sentiment de prêcher dans le désert sur ces sujets. Je…",
+      "link": "https://boris.schapira.dev/notes/2026-11-la-valeur-de-l-humain/",
+      "pubDate": "2026-11-29T23:00:00.000Z",
+      "source": "Boris Schapira",
+      "sourceUrl": "https://boris.schapira.dev/feed.xml",
+      "categories": [
+        "Web",
+        "Programmation"
+      ],
+      "image": "https://res.cloudinary.com/borisschapira/image/fetch/e_blur:200,c_crop,ar_1200:600,b_white/e_grayscale/w_1200/b_rgb:0a69c7,o_20/w_1000,c_fit,l_text:PT%20Sans_116:La%20valeur%20de%20l%E2%80%99humain,x_2,y_-68,co_black,o_80/w_1000,c_fit,l_text:PT%20Sans_116:La%20valeur%20de%20l%E2%80%99humain,y_-70,co_white/l_text:PT%20Sans_50:@boostmarks@hachyderm.io,g_south_east,x_98,y_65,co_black,o_20/l_text:PT%20Sans_50:@boostmarks@hachyderm.io,g_south_east,x_100,y_67,co_white/c_fill,g_south_east,r_max,h_45,l_masto,w_45,x_750,y_60/c_scale,g_south_west,l_avataar,w_150,x_60,y_40/https://boris.schapira.dev/assets/images/category/web.jpg",
+      "type": "blog"
+    },
+    {
       "id": "b91ba28c8a30",
       "title": "IA locale - Ollama, LM Studio, llama.cpp et votre machine",
       "description": "Faire tourner une IA en local se joue d'abord sur la mémoire : ce qu'un Mac à mémoire unifiée ou un PC avec sa VRAM peut charger, et à quelle vitesse. Puis Ollama, LM Studio et llama.cpp, leurs installations, leurs licences, et comment vérifier que le modèle tourne bien sur le GPU, et chez vous.",
