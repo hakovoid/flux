@@ -2,6 +2,171 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "7569f72384a5",
+      "title": "Sécuriser Symfony à l'ère de l'IA : voir venir l'attaque et filtrer en amont",
+      "description": "Info 1. Ne faites confiance à aucune entrée 2. Freiner les bots et protéger les comptes 3. Voir venir l'attaque et filtrer en amont Les deux premières parties ont mis en place des protections dans le code : contrôler ce qui entre, puis freiner les bots et protéger les comptes. Mais une protection que personne ne surveille finit par céder sans bruit, et une bonne partie du code qui tourne chez vous vient de vos dépendances : des paquets Composer et npm, écrits et publiés par d'autres. Cette…",
+      "link": "https://jolicode.com/blog/securiser-symfony-a-l-ere-de-l-ia-voir-venir-l-attaque-et-filtrer-en-amont",
+      "pubDate": "2026-12-08T10:44:00.000Z",
+      "source": "JoliCode",
+      "sourceUrl": "https://jolicode.com/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://jolicode.com/media/social-preview/securiser-symfony-a-l-ere-de-l-ia-voir-venir-l-attaque-et-filtrer-en-amont.png",
+      "type": "blog"
+    },
+    {
+      "id": "20916f0ec89f",
+      "title": "Sécuriser Symfony à l'ère de l'IA : freiner les bots et protéger les comptes",
+      "description": "Info 1. Ne faites confiance à aucune entrée 2. Freiner les bots et protéger les comptes 3. Voir venir l'attaque et filtrer en amont Dans la première partie, nous avons vu comment contrôler tout ce qui entre dans votre application. Mais un attaquant n'a pas toujours besoin d'une faille : il lui suffit parfois de répéter une requête légitime des milliers de fois, ou d'utiliser un mot de passe volé sur un autre site. Les agents IA rendent ces attaques encore moins chères à lancer. Cette deuxième…",
+      "link": "https://jolicode.com/blog/securiser-symfony-a-l-ere-de-l-ia-freiner-les-bots-et-proteger-les-comptes",
+      "pubDate": "2026-12-08T10:43:00.000Z",
+      "source": "JoliCode",
+      "sourceUrl": "https://jolicode.com/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://jolicode.com/media/social-preview/securiser-symfony-a-l-ere-de-l-ia-freiner-les-bots-et-proteger-les-comptes.png",
+      "type": "blog"
+    },
+    {
+      "id": "30d0d6952204",
+      "title": "Sécuriser Symfony à l'ère de l'IA : ne faites confiance à aucune entrée",
+      "description": "Info 1. Ne faites confiance à aucune entrée 2. Freiner les bots et protéger les comptes 3. Voir venir l'attaque et filtrer en amont L'attaquant a aussi un copilote Il y a quelques années, attaquer une application Web demandait du temps, des connaissances et de la patience. Il fallait lire le bundle JavaScript pour trouver les endpoints de l'API, deviner les payloads, écrire les scripts, gérer les erreurs, et recommencer. Aujourd'hui, un agent IA fait l'essentiel de ce travail. Donnez-lui une…",
+      "link": "https://jolicode.com/blog/securiser-symfony-a-l-ere-de-l-ia-ne-faites-confiance-a-aucune-entree",
+      "pubDate": "2026-12-08T10:42:00.000Z",
+      "source": "JoliCode",
+      "sourceUrl": "https://jolicode.com/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://jolicode.com/media/social-preview/securiser-symfony-a-l-ere-de-l-ia-ne-faites-confiance-a-aucune-entree.png",
+      "type": "blog"
+    },
+    {
+      "id": "f5b283bbb7ce",
+      "title": "2FAuth - Vos codes 2FA servis par votre propre serveur",
+      "description": "2FAuth range vos comptes 2FA sur votre propre serveur et vous sert les codes dans le navigateur, extension comprise. Activez le chiffrement de la base, désactivé par défaut, et sauvegardez la clé APP_KEY avec elle.",
+      "link": "https://korben.info/2fauth.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-08T09:35:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/2fauth/2fauth-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "9cc66b697b84",
+      "title": "Prelude 9B - Un LLM européen ouvert jusqu'aux logs",
+      "description": "OpenEuroLLM sort Prelude 9B, un modèle en 35 langues publié avec son code, ses logs et presque toutes ses données. Ce qu'il vaut, et pourquoi ce n'est pas encore un chatbot.",
+      "link": "https://korben.info/openeurollm-prelude-9b.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-08T09:16:07.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/openeurollm-prelude-9b/openeurollm-prelude-9b-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "69032db436f9",
+      "title": "Le Raspberry Pi 5 apprend enfin à faire dodo",
+      "description": "Raspberry Pi publie en préversion une vraie mise en veille pour le Pi 5, à moins de 600 mW à la prise, soit moins qu'un Pi éteint avec ses réglages d'usine. Sur quel matériel elle marche, et comment l'activer.",
+      "link": "https://korben.info/raspberry-pi-5-suspend-to-ram.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-08T09:01:13.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_2564709883625412581_hu_20b23da138614.webp",
+      "type": "blog"
+    },
+    {
+      "id": "af9cbf080b28",
+      "title": "Zero Breach Toolkit - Traquez Pegasus sur PC et smartphone",
+      "description": "Zero Breach Toolkit cherche hors ligne les traces publiées de Pegasus ou Predator sur votre PC et dans la sauvegarde de votre téléphone. Un résultat vert ne prouve rien, et l'exécutable non signé se vérifie avant de se lancer.",
+      "link": "https://korben.info/zero-breach-toolkit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-08T08:27:31.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/zero-breach-toolkit/zero-breach-toolkit-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "8bcf66cc8f08",
+      "title": "MaCursor - Changez tous les curseurs de votre Mac",
+      "description": "MaCursor remplace tous les curseurs de macOS, convertit les packs Windows et Linux, et glisse un traducteur, une capture et un presse-papiers sous le pointeur. Libre et gratuit.",
+      "link": "https://korben.info/macursor-curseurs-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-08T08:01:22.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/macursor-curseurs-mac/macursor-curseurs-mac-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "a7070b62dfd7",
+      "title": "TeamViewer - La mise à jour ou tchitchi !",
+      "description": "Une chaîne de failles notée 10 sur 10 permet d'exécuter du code sur les clients TeamViewer, sans identifiants ni clic. Les versions à installer selon votre client, ce qu'il faut faire si vous ne pouvez pas mettre à jour, et pourquoi ce scénario est aussi l'une des raisons de mon outil qui reste en local.",
+      "link": "https://korben.info/teamviewer-faille-critique-cvss-10.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-08T07:15:21.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/teamviewer-faille-critique-cvss-10/teamviewer-faille-critique-cvss-10-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "2c5aea1718ae",
+      "title": "La télémaintenance avec RustDesk",
+      "description": "La télémaintenance avec RustDesk {align=right} Dans mon quotidien professionnel, je dois me connecter assez régulièrement aux postes de travail de mes clients pour des travaux de maintenance : configurer une nouvelle imprimante, rectifier le tir après une mise à jour problématique, installer un codec manquant, etc.",
+      "link": "https://www.microlinux.fr/blog/rustdesk/",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "source": "Microlinux (Nicolas Kovacs)",
+      "sourceUrl": "https://www.microlinux.fr/feed_rss_created.xml",
+      "categories": [
+        "DevOps",
+        "Cloud"
+      ],
+      "image": "https://www.microlinux.fr/img/rustdesk-logo.png",
+      "type": "blog"
+    },
+    {
+      "id": "6e326c862390",
+      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+      "description": "",
+      "link": "https://www.youtube.com/watch?v=ICptdNWO4S0",
+      "pubDate": "2026-12-07T20:21:17.000Z",
+      "source": "Fireship",
+      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "7aa04c353a18",
       "title": "z86 - Le Pentium Pro est de retour sur FPGA",
       "description": "nand2mario a écrit de zéro un x86 classe Pentium Pro qui démarre Windows NT 4 et fait tourner Quake sur FPGA. Ce qu'il vaut, et comment l'essayer.",
@@ -359,6 +524,22 @@
       "type": "podcast",
       "audioUrl": "https://audio.audiomeans.fr/file/eiYNOubrDD/6d409b97-430b-4404-98b2-2032a642184b.mp3?_=1796302817",
       "duration": "12:44"
+    },
+    {
+      "id": "d7ae1faaa8ec",
+      "title": "🎤 2026, une année sur scène 🎤",
+      "description": "Are you not entertained? ©Maximus",
+      "link": "https://philippart-s.github.io/blog/2026-12-04-year-review/",
+      "pubDate": "2026-12-04T00:00:00.000Z",
+      "source": "Ourson's Blog (Stéphane Philippart)",
+      "sourceUrl": "https://philippart-s.github.io/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://philippart-s.github.io/blog/2026-12-04-year-review/cover.png",
+      "type": "blog"
     },
     {
       "id": "b27880e99c3a",

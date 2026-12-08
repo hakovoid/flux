@@ -2,6 +2,48 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "9d9823e93f22",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "pubDate": "2026-12-08T05:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "21baa3a3dd6f",
+      "title": "Post-quantum SSH on the Hub",
+      "description": "",
+      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+      "type": "blog"
+    },
+    {
+      "id": "e247d10d1448",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "description": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "pubDate": "2026-12-07T18:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
       "id": "e0e03f224727",
       "title": "Introducing Transcribe 2 — the new frontier for open-weight speech recognition",
       "description": "More accurate, nuanced audio transcription that runs wherever you need it. Now available in Nano for greater speed and flexibility.",
@@ -13,6 +55,48 @@
         "IA"
       ],
       "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "d46886757902",
+      "title": "Harness Adapters for All, Now!",
+      "description": "",
+      "link": "https://huggingface.co/blog/harness-adapters-for-all",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+      "type": "blog"
+    },
+    {
+      "id": "a394222af432",
+      "title": "Can coding agents accelerate social science?",
+      "description": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+      "link": "https://www.anthropic.com/research/social-science-rct",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "source": "Anthropic Research",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "e31c5b9f2978",
+      "title": "How Cohere’s AI helps Lemy support frontline workers",
+      "description": "With Embed and Rerank models behind the scenes, Lemy helps frontline teams stay focused on human care.",
+      "link": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/d48bb494fec6eae11dcd20ba0c24072bdfc513a1-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
       "type": "blog"
     },
     {
