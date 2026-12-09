@@ -2,6 +2,146 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "43db9794c554",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "description": "",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "pubDate": "2026-12-09T17:04:49.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+      "type": "blog"
+    },
+    {
+      "id": "68198ff7b36f",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "description": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "pubDate": "2026-12-09T17:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
+      "id": "8e6b1c07d0ac",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "pubDate": "2026-12-09T16:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "39b148bd8d8c",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "description": "",
+      "link": "https://huggingface.co/blog/recall-eval",
+      "pubDate": "2026-12-09T00:00:00.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "4816f202c85e",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "description": "",
+      "link": "https://huggingface.co/blog/allenai/specter3",
+      "pubDate": "2026-12-08T20:06:21.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+      "type": "blog"
+    },
+    {
+      "id": "ed1489c8631c",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "pubDate": "2026-12-08T18:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "8930167b6213",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "description": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "pubDate": "2026-12-08T17:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
+      "id": "c876d96cc3a8",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "description": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "pubDate": "2026-12-08T17:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
+      "id": "bc6025967d0f",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "description": "",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "pubDate": "2026-12-08T14:20:38.000Z",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+      "type": "blog"
+    },
+    {
+      "id": "6e720a665ec5",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "pubDate": "2026-12-08T08:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
       "id": "9d9823e93f22",
       "title": "Millennium expands access to OpenAI models and expertise",
       "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
@@ -27,6 +167,20 @@
         "IA"
       ],
       "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+      "type": "blog"
+    },
+    {
+      "id": "0f2d1c782b0c",
+      "title": "A new dwarf planet, hidden in public data",
+      "description": "Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.",
+      "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "source": "Anthropic Research",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://assets.claude.com/1ee596bd3c9c64a7795ad56105e4f28d31585c95.jpg",
       "type": "blog"
     },
     {

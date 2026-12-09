@@ -2,6 +2,196 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "67f2da1c8b12",
+      "title": "Geotrek-admin-mobile : la gestion des données Geotrek arrive sur le terrain",
+      "description": "Geotrek-admin-mobile (GTAM) est dispo­nible !",
+      "link": "https://makina-corpus.com/geotrek/geotrek-admin-mobile-la-gestion-des-donnees-geotrek-arrive-sur-le-terrain",
+      "pubDate": "2026-12-09T11:37:38.000Z",
+      "source": "Makina Corpus",
+      "sourceUrl": "https://makina-corpus.com/rss",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://makina-corpus.com/sites/default/files/2026-11/IMG_2841.png",
+      "type": "blog"
+    },
+    {
+      "id": "3a9364ff986a",
+      "title": "Carte live - Où poser vos relais Meshtastic et MeshCore",
+      "description": "Carte live affiche en direct ce que captent vos passerelles Meshtastic et MeshCore, puis recale un modèle de relief sur ces mesures pour choisir où poser un relais. Libre, auto-hébergé avec Docker en 64 bits, et tout jeune.",
+      "link": "https://korben.info/live-mesh-map-meshtastic-meshcore.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-09T11:21:09.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/live-mesh-map-meshtastic-meshcore/live-mesh-map-meshtastic-meshcore-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "c58c52910eda",
+      "title": "FRITZ!Box 4690 - Le routeur qui donne des ailes à votre box #sponso",
+      "description": "J'ai branché le pack FRITZ! (FRITZ!Box 4690, deux répéteurs Repeater 2700 et deux prises Smart Energy 200) derrière ma box opérateur. Mesh, prises qui mesurent, filtre DNS, sauvegarde : voilà ce que j'ai vérifié en une journée, ce que je n'ai pas essayé, et ce que ça coûte.",
+      "link": "https://korben.info/fritz-box-4690-test.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-09T11:12:08.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/fritz-box-4690-test/fritz-box-4690-test-1.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "ad990fdca031",
+      "title": "Comment se débarrasser des petites tâches de bureau fastidieuses avec TimeTonic ?",
+      "description": "Retrouver une photo dans une messagerie, recopier un compte rendu, vérifier deux versions du même fichier : ces petites tâches occupent les équipes. Avec Matthieu Gameiro, Olivier Sauvage examine comment TimeTonic permet de saisir les informations sur le terrain, même sans réseau, et de tester une première automatisation dans une PME. The post Comment se débarrasser des petites tâches de bureau fastidieuses avec TimeTonic ? appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/automatiser-petites-taches-bureau-timetonic/",
+      "pubDate": "2026-12-09T11:07:09.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f6df2165b601",
+      "title": "Vite+ : une seule CLI pour toute la toolchain web",
+      "description": "Vite+ unifie build, lint, formatage, tests et gestion de Node.js via une seule commande : `vp`. Initialement annoncé payant pour les entreprises, l’outil est finalement publié sous licence MIT. Je l’ai testé sur un projet client, avec Claude Sonnet pour réaliser la migration.",
+      "link": "https://blog.ippon.fr/2026/12/09/vite-une-seule-cli-pour-toute-la-toolchain-web/",
+      "pubDate": "2026-12-09T10:22:32.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/12/eyecatch.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "45c00e51a34a",
+      "title": "PHP bascule progressivement vers ZTS : ce que ça change pour FrankenPHP",
+      "description": "Avec la sortie de PHP 8.6 le 19 novembre 2026, les images Docker officielles adoptent par défaut le mode ZTS (Zend Thread Safety). C’est le mode dont a besoin FrankenPHP, le serveur d’applications que nous avons créé et que nous soutenons chez Les-Tilleuls.coop. Le ZTS est désormais presque aussi rapide que le NTS classique, et […] Cet article, PHP bascule progressivement vers ZTS : ce que ça change pour FrankenPHP, est paru en premier sur Les-Tilleuls.coop.",
+      "link": "https://les-tilleuls.coop/blog/php-8-6-zts-frankenphp",
+      "pubDate": "2026-12-09T08:10:02.000Z",
+      "source": "Les-Tilleuls.coop",
+      "sourceUrl": "https://les-tilleuls.coop/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "Cloud",
+        "IA"
+      ],
+      "image": "https://les-tilleuls.coop/wp-content/uploads/2023/12/php-lover.png",
+      "type": "blog"
+    },
+    {
+      "id": "6bb38dcbd64b",
+      "title": "NFS III - Les courses-poursuites de 1998 sur PS3, Vita et PC récent",
+      "description": "Need for Speed III: Hot Pursuit, version PC, tourne en natif sur PS3, PS Vita et Windows grâce à une recompilation en C. Il faut son CD, le Modern Patch 1.6.1 et une console déverrouillée, et le jeu en ligne ne passe plus.",
+      "link": "https://korben.info/nfs3-hot-pursuit-recompile-natif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-09T08:00:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/nfs3-hot-pursuit-recompile-natif/nfs3-hot-pursuit-recompile-natif-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "86055eb9fc37",
+      "title": "Le VPN gratuit de Firefox arrive sur iPhone",
+      "description": "Firefox déploie son VPN gratuit sur iPhone, sans compte et avec 5 Go par mois. Seul le trafic du navigateur est protégé, et à cause de WebKit, Firefox coupe la visio WebRTC et certaines passkeys tant qu'il est allumé.",
+      "link": "https://korben.info/firefox-vpn-gratuit-ios.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-09T07:12:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/firefox-vpn-gratuit-ios/firefox-vpn-gratuit-ios-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "e52bdf46cba0",
+      "title": "#388.src - Bilan Devoxx: Du Code aux Agents : Ce que Devoxx nous dit du futur avec Arnaud Héritier",
+      "description": "\"Le langage devient juste quelque chose d'anecdotique, ça ne l'était pas il y a six mois.\" Le D.E.V. de la semaine est Arnaud Héritier, responsable du comité de programme chez Devoxx France. Dans cet épisode, nous dressons le bilan de l'édition 2026 de Devoxx avec sept mois de recul, pour mieux comprendre ce qui s'est confirmé et ce qui a déjà changé dans notre métier. Entre l'explosion de l'IA générative, l'évolution du rapport aux langages de programmation, les nouveaux enjeux de…",
+      "link": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/388-19d409e54a3c",
+      "pubDate": "2026-12-09T04:00:29.000Z",
+      "source": "IFTTD - If This Then Dev",
+      "sourceUrl": "https://feeds.audiomeans.fr/feed/03d88297-85c1-475f-a491-a6c7a443ffca.xml",
+      "categories": [
+        "Programmation",
+        "IA",
+        "Web"
+      ],
+      "image": "https://static.audiomeans.fr/img/episode/c751b4d6-b2f6-4f26-acfa-613e5ea790bb.jpg",
+      "type": "podcast",
+      "audioUrl": "https://audio.audiomeans.fr/file/eiYNOubrDD/1b1d24ba-a0ee-46b7-8ba2-19d409e54a3c.mp3?_=1796734829",
+      "duration": "01:00:22"
+    },
+    {
+      "id": "3cf3b2580703",
+      "title": "re:Invent 2026: ce que les annonces AWS changent dans la construction de votre plateforme IA",
+      "description": "re:Invent 2026 a apporté 48 nouveautés autour d'Amazon Bedrock AgentCore. À partir d'une architecture de plateforme d'agents IA multi-comptes, cet article montre ce qui change brique par brique, ce qui est disponible en Europe et la direction que prend AWS.",
+      "link": "https://blog.ippon.fr/2026/12/08/re-invent-2026-ce-que-les-annonces-aws-changent-dans-la-construction-de-votre-plateforme-ia/",
+      "pubDate": "2026-12-08T22:20:34.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/12/Gemini_Generated_Image_j5bgtrj5bgtrj5bg.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "ec687d29a8c8",
+      "title": "Test du HOTO SNAPBLOQ I-A06, le fer à souder sans fil portable qui chauffe vraiment vite",
+      "description": "Le HOTO SNAPBLOQ I-A06 est un fer à souder sans fil qui chauffe vite jusqu'au bout de la panne. Sa batterie de 2 000 mAh délivre jusqu'à 60 W (140 W avec une alimentation adaptée), la température se règle de 100 à 450 °C et trois pannes C245 sont fournies.",
+      "link": "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-08T17:19:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "54db9f0252d2",
+      "title": "Comptoir OCTO avec Mélanie DRUCY de Peaksys : Construire une organisation tech qui apprend en permanence",
+      "description": "Comment faire de l'amélioration continue un réflexe quotidien, au-delà du programme de transformation ? Mélanie DRUCY, directrice Learn to Scale chez Peaksys, raconte le parcours : Accelerate, Go to Product, puis le Lean Management à l'échelle de Cdiscount. Paliers, 5C, résultats chiffrés et enseignements.",
+      "link": "https://blog.octo.com/comptoir-octo--construire-une-organisation-tech-qui-apprend-a-progresser-en-permanence",
+      "pubDate": "2026-12-08T16:24:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "7569f72384a5",
       "title": "Sécuriser Symfony à l'ère de l'IA : voir venir l'attaque et filtrer en amont",
       "description": "Info 1. Ne faites confiance à aucune entrée 2. Freiner les bots et protéger les comptes 3. Voir venir l'attaque et filtrer en amont Les deux premières parties ont mis en place des protections dans le code : contrôler ce qui entre, puis freiner les bots et protéger les comptes. Mais une protection que personne ne surveille finit par céder sans bruit, et une bonne partie du code qui tourne chez vous vient de vos dépendances : des paquets Composer et npm, écrits et publiés par d'autres. Cette…",
@@ -490,6 +680,22 @@
         "Web"
       ],
       "image": "https://korben.info/chiffrement-post-quantique-nsa-ia-ml-kem/chiffrement-post-quantique-nsa-ia-ml-kem-1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "441cd5bc1053",
+      "title": "IMPORTANT.",
+      "description": "Et 4 autres réflexes Claude Code qui freinent Opus 5.5 + le prompt pour tout repenser",
+      "link": "https://codecodecoders.substack.com/p/important",
+      "pubDate": "2026-12-04T09:11:50.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!rIu1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80c2fe6c-fc1a-47ae-a0b8-ffd08b2b1dc0_2912x1632.png",
       "type": "blog"
     },
     {

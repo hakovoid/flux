@@ -281,6 +281,22 @@
       "type": "blog"
     },
     {
+      "id": "d754af75c97b",
+      "title": "Le problème à un million de dollars",
+      "description": "Mais aussi : votre pare-feu bloque peut-être l’agent de Google, Nvidia reprend Jensen Huang et Anthropic passe son API en Rust",
+      "link": "https://codecodecoders.substack.com/p/le-probleme-a-un-million-de-dollars",
+      "pubDate": "2026-11-27T17:34:20.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!hn69!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd475c746-1cf5-4be3-91ba-bf29035c4b24_1456x816.png",
+      "type": "blog"
+    },
+    {
       "id": "88710f9da725",
       "title": "The wild world of tech in 2027...",
       "description": "",
@@ -809,6 +825,20 @@
       "type": "blog"
     },
     {
+      "id": "f7a73e0b9b25",
+      "title": "The $950 Billion Man: When a CEO Becomes Too Big to Fire",
+      "description": "Jensen Huang’s return to Nvidia has triggered an extraordinary market rally.",
+      "link": "https://upskiller.substack.com/p/the-950-billion-man-when-a-ceo-becomes",
+      "pubDate": "2026-11-24T20:25:24.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Pqjj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b9f37a0-8301-4f98-a53f-18973046e917_836x580.png",
+      "type": "blog"
+    },
+    {
       "id": "3cb6a22ea502",
       "title": "Parvis : l’assistant IA des communes qui cite ses sources",
       "description": "À l’occasion du Salon des Maires et des Collectivités Locales, où nous sommes présent·es, notre coopérative et Tilia lancent Parvis, un assistant pour les communes qui répond aux questions des habitants et habitantes à partir du site et des documents de la mairie. Chaque réponse cite sa source : un clic, et l’on arrive sur […] Cet article, Parvis : l’assistant IA des communes qui cite ses sources, est paru en premier sur Les-Tilleuls.coop.",
@@ -1036,6 +1066,20 @@
       "type": "blog"
     },
     {
+      "id": "7b0886836a4c",
+      "title": "CrowdStrike Wants Zscaler. But the Real Story Is the Coming Consolidation of Cybersecurity.",
+      "description": "Two of the industry’s biggest names are reportedly discussing a merger. So what ?",
+      "link": "https://upskiller.substack.com/p/crowdstrike-wants-zscaler-but-the",
+      "pubDate": "2026-11-22T01:20:50.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!q_q8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f5a6eee-6b7c-474e-8b5a-25d93b114a0d_1170x301.jpeg",
+      "type": "blog"
+    },
+    {
       "id": "fc13e0057adf",
       "title": "Apple - Londres ne peut plus cacher son injonction sur iCloud",
       "description": "Le tribunal britannique des pouvoirs d'enquête confirme que le Home Office a remis à Apple une injonction technique, secret que même le chatbot de Google connaissait. Son contenu reste caché, la Protection avancée des données reste fermée aux Britanniques qui ne l'avaient pas activée, et en France elle s'active toujours dans les Réglages.",
@@ -1093,6 +1137,20 @@
         "Web"
       ],
       "image": "https://korben.info/ibou-api-recherche-tuto/ibou-api-recherche-tuto-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "83f780f337dd",
+      "title": "Anthropic’s $93.5 Billion IPO: Wall Street Just Bought Into an AI Company It May Never Control",
+      "description": "This IPO is an experiment in whether public shareholders will finance extraordinary AI infrastructure commitments while accepting unusually limited influence over the company spending their money.",
+      "link": "https://upskiller.substack.com/p/anthropics-935-billion-ipo-wall-street",
+      "pubDate": "2026-11-21T12:57:56.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!of3u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F022099f0-1621-4fcc-a055-25a70f3e4f40_1170x623.jpeg",
       "type": "blog"
     },
     {
@@ -1157,6 +1215,22 @@
         "DevOps"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f4adaaf4d3b0",
+      "title": "5 000 humains, 0 IA pour GTA VI",
+      "description": "Mais aussi : l’action Anthropic fixée à 83 dollars, GPT-6.2 coûte 20 % de moins dans l’API, et une IA lit les correctifs pour attaquer",
+      "link": "https://codecodecoders.substack.com/p/5-000-humains-0-ia-pour-gta-vi",
+      "pubDate": "2026-11-20T13:30:09.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!NYAU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7bf85618-12b1-4bda-ab50-0a510bb12f63_2912x1632.png",
       "type": "blog"
     },
     {
@@ -1316,6 +1390,20 @@
       "type": "blog"
     },
     {
+      "id": "10e6ef75b7c9",
+      "title": "Fractile is worth $7 Billion without shipping a chip. The real story is what Nvidia can’t easily fix.",
+      "description": "The AI industry has spent hundreds of billions buying more computing power. A little-known British startup is betting that the real bottleneck is somewhere else entirely.",
+      "link": "https://upskiller.substack.com/p/fractile-is-worth-7-billion-without",
+      "pubDate": "2026-11-19T17:10:35.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!-HVv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7c38415-c196-4bfa-acd7-2a7d89c156e5_542x144.png",
+      "type": "blog"
+    },
+    {
       "id": "de838c6be9dc",
       "title": "Windows 11 va bientôt noter le niveau de sécurité de votre PC",
       "description": "Avec la baseline protection, en préversion, Windows 11 résume huit protections en un seul oui ou non que les applis pourront lire. Ce qui est vérifié, ce que les éditeurs peuvent en faire, et quels PC risquent de se faire recaler.",
@@ -1470,6 +1558,20 @@
       "type": "blog"
     },
     {
+      "id": "3dcca5c7a482",
+      "title": "The Next $1 Trillion Battle in tech isn’t about AI Models. It’s about Who controls your purchases.",
+      "description": "What happens when AI starts shopping for you, and the companies controlling its recommendations have their own interests?",
+      "link": "https://upskiller.substack.com/p/the-next-1-trillion-battle-in-tech",
+      "pubDate": "2026-11-18T17:22:33.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!f1xj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6bdcc12c-1922-4eb6-ba4a-79c198082449_1998x1274.png",
+      "type": "blog"
+    },
+    {
       "id": "bf81ff04eb9c",
       "title": "SkillEvaluator - Vos skills IA ont peut-être un YAML pété ?",
       "description": "SkillEvaluator, l'outil open source de NVIDIA, évalue les skills d'agents IA en trois étages. Testé sur mes douze skills : un YAML cassé noté A, et des skills que l'agent oublie souvent de charger.",
@@ -1565,6 +1667,20 @@
       "type": "podcast",
       "audioUrl": "https://cdn.double-slash.dev/episodes/DS_147_news-nov26.mp3",
       "duration": "2733"
+    },
+    {
+      "id": "391f8eec7e72",
+      "title": "Wall Street Wants to Tokenize Your Shares. Corporate America Just Said No.",
+      "description": "The owner of the New York Stock Exchange is preparing a blockchain-based stock market.",
+      "link": "https://upskiller.substack.com/p/wall-street-wants-to-tokenize-your",
+      "pubDate": "2026-11-17T17:39:30.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!tnEE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6568b678-47a6-4fa7-be9e-cd1ce7e31565_1608x930.png",
+      "type": "blog"
     },
     {
       "id": "2a3a4ec1ea73",
