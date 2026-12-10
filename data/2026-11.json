@@ -2551,6 +2551,23 @@
       "type": "blog"
     },
     {
+      "id": "8192e09c7508",
+      "title": "Claude Code sur un projet Symfony : le guide de prise en main pour votre équipe",
+      "description": "Claude Code est l’agent de code d’Anthropic. Depuis l’application de bureau, un IDE ou le terminal, il lit le dépôt, modifie des fichiers, lance des commandes et vérifie son travail en exécutant vos tests. La documentation officielle explique très bien comment l’installer et le configurer. Cet article raconte autre chose : ce que nous avons […] Cet article, Claude Code sur un projet Symfony : le guide de prise en main pour votre équipe, est paru en premier sur Les-Tilleuls.coop.",
+      "link": "https://les-tilleuls.coop/blog/claude-code-symfony-prise-en-main",
+      "pubDate": "2026-11-10T14:00:44.000Z",
+      "source": "Les-Tilleuls.coop",
+      "sourceUrl": "https://les-tilleuls.coop/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "Cloud",
+        "IA"
+      ],
+      "image": "https://les-tilleuls.coop/wp-content/uploads/2022/05/vignette-symfony.png",
+      "type": "blog"
+    },
+    {
       "id": "3abdf2d7994f",
       "title": "Platypus - L'ornithorynque qui vous fait cligner des yeux",
       "description": "Platypus Companion fait passer quelques secondes un ornithorynque en bas de l'écran, sur Mac et Windows, pour vous rappeler de cligner des yeux, de vous étirer ou de faire une pause. Version gratuite, complète à quelques euros.",
