@@ -2,6 +2,159 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "cd6b7ac691ae",
+      "title": "The company that guards your secrets just lost its own...",
+      "description": "",
+      "link": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
+      "pubDate": "2026-12-11T18:08:20.000Z",
+      "source": "Fireship",
+      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "85c18a980aa5",
+      "title": "76 secondes.",
+      "description": "Un agent de test a visé le vrai serveur de Hex. Mais aussi : Claude interdit en cryptanalyse, Nano Banana 3 et Exa à 7 milliards de dollars",
+      "link": "https://codecodecoders.substack.com/p/76-secondes",
+      "pubDate": "2026-12-11T14:52:53.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!tRWe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61e73a7b-a4d6-4b02-a0f0-37a9f73e1c61_2912x1632.png",
+      "type": "blog"
+    },
+    {
+      "id": "c9b7c5306bef",
+      "title": "Piratage de GitHub - On connaît enfin les détails",
+      "description": "GitHub boucle l'enquête sur l'intrusion de mai : environ 4 300 dépôts internes copiés, des infos clients dedans, et une chaîne de tokens volés partie de TanStack.",
+      "link": "https://korben.info/github-incident-mai-depots-internes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-11T12:14:02.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/img/logo-small.svg",
+      "type": "blog"
+    },
+    {
+      "id": "cf0c76228bb8",
+      "title": "Une belle fuite dans HDCP 2.x mais pas de quoi enregistrer Netflix pour autant",
+      "description": "Un chercheur a trouvé 12 clés privées HDCP 2.x dans les firmwares de 303 modèles d'écrans. De quoi enregistrer Netflix ? Pas vraiment, et voici pourquoi.",
+      "link": "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-11T11:55:34.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans/hdcp-2-cles-privees-firmwares-ecrans-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "c3598c45d698",
+      "title": "Luciole - Le LLM ouvert qui cause français",
+      "description": "Luciole, la famille de LLM ouverts de LINAGORA et OpenLLM-France, se lance dans Ollama en une commande. Trois tailles entraînées sur Jean Zay, poids, code et données publiés, et un essai sur mon Mac avec les vieux pièges qui avaient fait trébucher Lucie.",
+      "link": "https://korben.info/openllm-france-luciole-llm.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-11T10:00:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/openllm-france-luciole-llm/openllm-france-luciole-llm-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "e0f37b10c0a7",
+      "title": "GTA VI - Manni L. Perez primée après des années de silence",
+      "description": "Manni L. Perez a remporté le prix de la meilleure performance pour Lucia. Derrière, des acteurs tenus par NDA, noms de code et combinaisons à velcro.",
+      "link": "https://korben.info/gta-vi-acteurs-secret-manni-perez.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-11T08:51:22.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_12801354650800786284_hu_a346d1da6c0795fe.webp",
+      "type": "blog"
+    },
+    {
+      "id": "198fb01a5830",
+      "title": "Sankaigo Downhill - La montagne qui vous gagne sans quitter votre canapé",
+      "description": "Sankaigo Downhill fait dévaler 17 vraies pistes dans le navigateur, tracé OpenStreetMap et relief relevé à l'appui. Gratuit, sans compte, avec un mode reconnaissance.",
+      "link": "https://korben.info/sankaigo-downhill-ski-navigateur.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-11T08:11:12.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/sankaigo-downhill-ski-navigateur/sankaigo-downhill-ski-navigateur-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "cfd23e6e5793",
+      "title": "HC - Vos vieilles piles HyperCard à nouveau fonctionnelles",
+      "description": "HC, une app Mac gratuite sous licence MIT, rouvre les piles HyperCard de 1987 à 1998, et une bonne partie repartent sans retoucher leurs scripts HyperTalk. Les XCMD doivent avoir été refaits et les sons des ressources ne sont pas lus, mais on peut l'essayer dans le navigateur.",
+      "link": "https://korben.info/hc-hypercard-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-11T08:00:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/hc-hypercard-mac/hc-hypercard-mac-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "6169d9559e14",
+      "title": "Earth 64 - Votre quartier en niveau Mario 64, gore compris",
+      "description": "Earth 64 transforme un coin de carte en niveau Super Mario 64 jouable. Mais depuis le 9 décembre, armes, passants tuables et un temple sur l'île d'Epstein s'invitent.",
+      "link": "https://korben.info/earth-64-lieux-reels-mario-64.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-11T07:39:53.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/earth-64-lieux-reels-mario-64/earth-64-lieux-reels-mario-64-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "fcb0c123efb0",
+      "title": "Agents IA : les équipes de dev ont adopté l'outil, pas encore le métier",
+      "description": "La moitié des équipes de dev voient la relecture ralentir depuis l'arrivée de l'IA. Un test gratuit de maturité IA et une étude publique, mise à jour au fil des réponses, confirment ce que je voyais sur le terrain.",
+      "link": "https://yoandev.co/equipes-dev-agents-ia-etude",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/equipes-dev-agents-ia-etude.webp",
+      "type": "blog"
+    },
+    {
       "id": "4d423e2e3570",
       "title": "Que faire face à l’IA ?",
       "description": "Dans le cadre du lancement de la revue L’Intégrale, je signe ce papier « Que faire de l’IA ? » dans la rubrique Géopolitique de l’IA. Aux côtés notamment de Valentin Goujon et Evgeny Morozov. Et grâce aux précieuses remarques Que faire face à l’IA ? first appeared on Mais où va le Web.",
