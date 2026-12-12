@@ -2,6 +2,81 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "bc6d042cca74",
+      "title": "Faille Ledger - Certains comptes Taproot doivent déménager",
+      "description": "Un biais dans les signatures de Ledger peut exposer des clés privées. Compte Taproot ayant envoyé avec l'appli Bitcoin avant la 2.6.0 : mise à jour puis transfert, ou transfert immédiat vers bc1q sur Nano S.",
+      "link": "https://korben.info/ledger-faille-signature-applis-crypto.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-12T17:39:22.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/img/logo-small.svg",
+      "type": "blog"
+    },
+    {
+      "id": "11519f52c62c",
+      "title": "Reticulating Splines - Rejouer à SimCity 2000 sans le jeu",
+      "description": "Ce remake gratuit de SimCity 2000, tiré d'OpenSC2K, livre ses propres graphismes et sons. Votre vieille copie du jeu devient facultative.",
+      "link": "https://korben.info/reticulating-splines-simcity-2000.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-12T17:13:57.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/reticulating-splines-simcity-2000/reticulating-splines-simcity-2000-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "0e4986ca02ed",
+      "title": "Neuromancer - Le roman culte des hackers enfin adapté en série",
+      "description": "Nouveau teaser pour Neuromancer, l'adaptation en série du roman culte de William Gibson : dix épisodes sur Apple TV à partir du 22 janvier 2027.",
+      "link": "https://korben.info/neuromancer-serie-apple-tv.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-12T09:30:24.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_17190949419952057438_hu_e2868335dea5bbb4.webp",
+      "type": "blog"
+    },
+    {
+      "id": "daa5b9f74e95",
+      "title": "Olo - Le bureau BeOS revient sous Linux, en Rust",
+      "description": "Olo reprend les onglets jaunes, la Deskbar et le Tracker de BeOS dans un bureau Wayland en Rust pour Fedora, avec des outils pour piloter vos agents de code.",
+      "link": "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-12T08:31:50.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/olo-bureau-linux-beos-rust/olo-bureau-linux-beos-rust-1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "4c808751714d",
+      "title": "Fuite Ryanair - Méfiez-vous des faux mails de réservation",
+      "description": "Environ 500 000 passagers Ryanair ont vu fuiter nom, coordonnées et référence de réservation chez APEXX, son prestataire de paiement. Ce que Ryanair a bloqué et comment éviter le phishing qui va suivre.",
+      "link": "https://korben.info/ryanair-fuite-donnees-apexx.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-12T08:12:42.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/img/logo-small.svg",
+      "type": "blog"
+    },
+    {
       "id": "cd6b7ac691ae",
       "title": "The company that guards your secrets just lost its own...",
       "description": "",
