@@ -2,6 +2,53 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "46a05a8192db",
+      "title": "Votre routeur MediaTek est-il une passoire Wi-Fi ?",
+      "description": "Un chercheur a ouvert une session WPA3 sans le mot de passe sur un routeur GL.iNet, à cause du pilote Wi-Fi fermé de MediaTek. Les firmwares qu'il a examinés ne corrigent pas cette faille : voici comment estimer si vous êtes concerné et quoi faire.",
+      "link": "https://korben.info/mediatek-mt-wifi-faille-wpa3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-13T09:31:04.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_14143756222389006617_hu_a199aedee17171cb.webp",
+      "type": "blog"
+    },
+    {
+      "id": "da23aa6131c6",
+      "title": "L'humanité a-t-elle les moyens de s'offrir l'IA ?",
+      "description": "En novembre 2025, je présentais, dans le cadre de la conférence School of Product d’OCTO, un talk intitulé L’humanité a-t-elle les moyens de s’offrir l’IA ?. Alors que le sujet devient de plus en plus discuté (est-ce la faute des canicules multiples du printemps et de l’été 2026 ? Non, soyons lucides, tout le monde a préféré oublier), la vidéo continue de tourner et j’ai pu rejouer des variantes de cette présentation à de multiples reprises, devant des grands clients (merci à la SNCF, AXA, la…",
+      "link": "https://standblog.org/blog/post/2026/12/13/L-humanite-a-t-elle-les-moyens-de-s-offrir-l-IA",
+      "pubDate": "2026-12-13T09:22:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": "https://standblog.org/dc-blog/public/2026/.Tristan_sur_sce_ne_a__la_SoPO_m.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "2c595b7aeb9d",
+      "title": "Software factory IA : une squad de bots Orca code une feature de A à Z",
+      "description": "Une issue GitHub en entrée, une release en sortie. Entre les deux, dix bots Claude orchestrés par Orca écrivent la spec, les tests et le code, se relisent et livrent, et s'arrêtent quand une décision revient à un humain. Présentation d'Agentic Squad, un kit open source, et mise en place pas à pas.",
+      "link": "https://yoandev.co/agentic-squad-software-factory-ia",
+      "pubDate": "2026-12-13T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/agentic-squad-software-factory-ia.webp",
+      "type": "blog"
+    },
+    {
       "id": "bc6d042cca74",
       "title": "Faille Ledger - Certains comptes Taproot doivent déménager",
       "description": "Un biais dans les signatures de Ledger peut exposer des clés privées. Compte Taproot ayant envoyé avec l'appli Bitcoin avant la 2.6.0 : mise à jour puis transfert, ou transfert immédiat vers bc1q sur Nano S.",
@@ -227,6 +274,22 @@
         "IA"
       ],
       "image": "https://yoandev.co/img/equipes-dev-agents-ia-etude.webp",
+      "type": "blog"
+    },
+    {
+      "id": "0e9d1f35b84a",
+      "title": "☕️ Java à l'ère de l'IA 🤖 - partie 8 : agents (2/2)",
+      "description": "Choice. The problem is choice. ©Neo",
+      "link": "https://philippart-s.github.io/blog/2026-12-11-java-and-ai-part8/",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "source": "Ourson's Blog (Stéphane Philippart)",
+      "sourceUrl": "https://philippart-s.github.io/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://philippart-s.github.io/blog/2026-12-11-java-and-ai-part8/cover.png",
       "type": "blog"
     },
     {
