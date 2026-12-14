@@ -2,6 +2,62 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "974ad9b2839a",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "pubDate": "2026-12-14T20:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "db0dc8bb8f48",
+      "title": "Meet Skydive",
+      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "link": "https://openai.com/index/meet-skydive",
+      "pubDate": "2026-12-14T18:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "a70ebebad4f4",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "description": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails. The post Small model edits can remove AI refusal behavior, but a training-based defense…",
+      "link": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "pubDate": "2026-12-14T17:01:03.000Z",
+      "source": "Microsoft Research",
+      "sourceUrl": "https://www.microsoft.com/en-us/research/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/FIG1_FoolsGold_MSR-BLG.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "5410625b4f9d",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "pubDate": "2026-12-14T00:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
       "id": "c530ccf18939",
       "title": "Introducing GPT‑6.3 Astra",
       "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",

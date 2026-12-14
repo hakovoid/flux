@@ -2,6 +2,173 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "6935debf469f",
+      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "description": "",
+      "link": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+      "pubDate": "2026-12-14T17:44:23.000Z",
+      "source": "Fireship",
+      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c355163ecc48",
+      "title": "Je vais offrir un Kodak SlideTag à Korben pour Noël, mais ne lui dites surtout pas !",
+      "description": "Le Kodak SlideTag, fabriqué par Reto sous licence Kodak, est un porte-clés en forme de diapositive avec écran e-ink couleur de 1,54 pouce, pouvant stocker douze photos envoyées en Bluetooth. Il fait aussi office de balise compatible Localiser d'Apple et Find Hub de Google, avec une pile CR2032 et un prix de 42 euros sur Amazon France.",
+      "link": "https://korben.info/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-14T17:18:54.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas-1.avif",
+      "type": "blog"
+    },
+    {
+      "id": "052058d76520",
+      "title": "Apple changerait les puces de ses serveurs d'IA en 2027",
+      "description": "Apple commencerait à renouveler en 2027 les serveurs de Private Cloud Compute, selon Mark Gurman de Bloomberg. Des puces basées sur la M5 Ultra succéderaient aux M2 Ultra qui font tourner une partie d'Apple Intelligence à distance, sans gain de vitesse chiffré ni date de fonction associée.",
+      "link": "https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-14T17:02:04.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "3e7394cecc2c",
+      "title": "iFixit Workbench, un carnet d'entretien gratuit pour vos appareils et votre voiture",
+      "description": "iFixit lance Workbench (l'Établi en français), un carnet d'entretien gratuit où l'on enregistre ses appareils ou sa voiture par recherche ou photo de l'étiquette. La fiche réunit manuel, tutos et pièces compatibles, avec rappels d'entretien issus du constructeur ou personnalisés, dans un catalogue de plus de 75 000 appareils.",
+      "link": "https://korben.info/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-14T16:55:56.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "abfb270e1c5f",
+      "title": "Du Software Craftsmanship à l’artisanat logiciel augmenté",
+      "description": "Les dernières générations de modèles d'intelligence artificielle ébranlent profondément le sentiment d'utilité des développeurs. Face à la qualité croissante du code généré et à l'autonomie des agents, une question existentielle émerge : quelle sera demain la place du développeur dans la construction des logiciels ?",
+      "link": "https://blog.octo.com/du-software-craftsmanship-a-lartisanat-logiciel-augmente",
+      "pubDate": "2026-12-14T15:48:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "eb36fb85e9aa",
+      "title": "Arc lâche Mac et Windows le 22 décembre - Ce qu'il faut sauver",
+      "description": "Arc pour macOS et Windows cesse de fonctionner le 22 décembre, et les demandes de copie des données de compte se ferment le 15. Dia récupère l'essentiel, mais ne tourne ni sur Mac Intel ni sous Windows 10.",
+      "link": "https://korben.info/arc-fin-22-decembre.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-14T12:49:44.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/arc-fin-22-decembre/arc-fin-22-decembre-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "d5f145fccf9c",
+      "title": "Portable Markdown - Un remplaçant au format PDF qui auto-vérifie son contenu",
+      "description": "Portable Markdown range texte, polices et pagination dans un seul fichier qu'on corrige au clavier. Essai sur une facture : les totaux faux sont bloqués, mais le œ coince avec la police par défaut et ça ne remplace pas la facture électronique.",
+      "link": "https://korben.info/portable-markdown-pmd.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-14T10:16:37.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/portable-markdown-pmd/portable-markdown-pmd-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "7a5a79bd83f1",
+      "title": "macOS tourne maintenant sur Raspberry Pi 5... d'après son auteur",
+      "description": "Project Malum affirme faire démarrer macOS 27.2.1 sur un Raspberry Pi 5. Les preuves publiées sont celles de l'auteur, aucun guide d'installation n'est encore publié et la licence d'Apple réserve macOS aux Mac.",
+      "link": "https://korben.info/macos-raspberry-pi-5-malum.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-14T09:50:37.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/macos-raspberry-pi-5-malum/macos-raspberry-pi-5-malum-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "5ecef9bfcfd8",
+      "title": "AI Hulud - Le ver qui attend votre prochain git pull",
+      "description": "AI Hulud glisse des fichiers d'agents dans des dépôts déjà utilisés. Essai sur Claude Code : un hook arrivé après coup part sans question.",
+      "link": "https://korben.info/ai-hulud-ver-agents-ia-depots.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-14T09:19:44.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/ai-hulud-ver-agents-ia-depots/ai-hulud-ver-agents-ia-depots-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "aded1b6895f5",
+      "title": "Korben Remote Desktop - Mon bureau à distance passe sur iPhone",
+      "description": "Présentée en octobre, mon app de prise de contrôle à distance est arrivée gratuitement sur iPhone et iPad le 29 novembre, et sa version Mac encaisse mieux les coupures, la veille et les plantages. À condition de mettre à jour le client et l'agent.",
+      "link": "https://korben.info/korben-remote-desktop-nouveautes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-14T06:47:05.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/korben-remote-desktop-nouveautes/korben-remote-desktop-nouveautes-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "e90990a26ba7",
+      "title": "Orchestrer des workflows d'agents IA avec AWF",
+      "description": "Il y a quelque temps, je souhaitais mettre en place un script qui me permette d’orchestrer un workflow d’agents. Ce dernier devait mélanger de la récupération et de l’export de données avec un ou plusieurs traitements agentiques. J’avais imaginé la création d’un fichier de configuration qui pourrait être partagé au sein d’une équipe permettant d’avoir un workflow reproductible. Cela me semblait plus intéressant que de tout faire depuis un harness existant. J’ai alors commencé à développer ma…",
+      "link": "https://www.jdecool.fr/blog/2026/12/14/orchestrer-des-workflows-d-agents-ia-avec-awf.html",
+      "pubDate": "2026-12-13T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://www.jdecool.fr/img/jdecool.jpg",
+      "type": "blog"
+    },
+    {
       "id": "46a05a8192db",
       "title": "Votre routeur MediaTek est-il une passoire Wi-Fi ?",
       "description": "Un chercheur a ouvert une session WPA3 sans le mot de passe sur un routeur GL.iNet, à cause du pilote Wi-Fi fermé de MediaTek. Les firmwares qu'il a examinés ne corrigent pas cette faille : voici comment estimer si vous êtes concerné et quoi faire.",
