@@ -2,6 +2,157 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "cbd86ccf6a3d",
+      "title": "s&box devient gratuit et revient aux sources de Garry's Mod",
+      "description": "Facepunch rend s&box gratuit sur Steam, sous Windows et Linux, et le recentre sur le mode Sandbox et le Workshop. L'export de jeux autonomes, lui, passe toujours par Valve.",
+      "link": "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-15T22:09:41.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/sddefault_10316982187355290073_hu_3566de7017d0ef85.webp",
+      "type": "blog"
+    },
+    {
+      "id": "24d52439be79",
+      "title": "Tesla - La conduite autonome a son feu vert mais faudra encore attendre un peu",
+      "description": "Les États de l'UE ont voté pour la conduite assistée de Tesla. Pas d'autonomie pour autant : le conducteur reste responsable, il faut une Tesla HW4 ou plus récente et attendre la publication de la décision.",
+      "link": "https://korben.info/tesla-conduite-assistee-ue.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-15T22:02:19.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/tesla-conduite-assistee-ue/tesla-conduite-assistee-ue-1.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "1341f1110497",
+      "title": "L'usine à vulnérabilités, v2 : ACP, OpenCode Go, et la fin de la dépendance au fournisseur",
+      "description": "TL;DR Suite de l’usine à findings : le flux métier (planification, audit, admission, repro, contre-expertise, gate humain) n’a pas changé. Ce qui a changé, c’est toute la couche qui le fait tourner. Les workers ne sont plus des sessions Devin qu’un hook relance en boucle : un seul worker générique pilote les agents via ACP (Agent Client Protocol). Devin, Mistral Vibe et OpenCode (et d’autres) parlent le même protocole ; changer de fournisseur pour une lane est une ligne de config. J’ai profité…",
+      "link": "https://blog.zwindler.fr/2026/12/15/usine-agentique-v2-acp/",
+      "pubDate": "2026-12-15T21:35:58.000Z",
+      "source": "Zwindler's Reflection",
+      "sourceUrl": "https://blog.zwindler.fr/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "Programmation"
+      ],
+      "image": "https://blog.zwindler.fr/2026/12/usine_findings_acp_v2.webp",
+      "type": "blog"
+    },
+    {
+      "id": "6f3066bb7191",
+      "title": "L’IA dans le commerce B2B, par où commencer ?",
+      "description": "Un agent IA peut-il trouver la bonne pièce détachée et passer commande au tarif négocié ? Markus Dränert, dirigeant d’Intershop, explique comment choisir un premier essai, mesurer le temps gagné et décider quelles étapes confier à l’agent. Vidéo en anglais avec sous-titres français et version audio française à écouter sur Spotify. The post L’IA dans le commerce B2B, par où commencer ? appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/ia-commerce-b2b-par-ou-commencer/",
+      "pubDate": "2026-12-15T16:16:53.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://oliviersauvage.com/wp-content/uploads/2026/12/B2Biz-14-–-Markus-Dranert-CEO-Intershop.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "84475f90c8a6",
+      "title": "l'IA et les robots changent la lutte contre le cancer (avec Julien Welmant)",
+      "description": "Chaque année, 400 000 enfants dans le monde apprennent qu'ils ont un cancer, et un tiers d'entre eux passera par la radiothérapie. Derrière ce mot se cache une réalité que peu de gens connaissent : une salle blindée de deux mètres de béton et de dix centimètres de plomb, où personne ne peut entrer pendant le traitement. Ni le médecin, ni les parents. À 4 ou 5 ans, un enfant doit y rester seul et immobile, chaque jour, parfois une heure, pendant des semaines. Comment rendre ce moment supportable…",
+      "link": "https://shows.acast.com/a-la-french/episodes/6b216526c923f293a16cc2a3",
+      "pubDate": "2026-12-15T16:04:54.000Z",
+      "source": "A la French",
+      "sourceUrl": "https://feeds.acast.com/public/shows/6966aba40b081bb8b92e4a16",
+      "categories": [
+        "Programmation",
+        "IA"
+      ],
+      "image": "https://assets.pippa.io/shows/6966aba40b081bb8b92e4a16/1797350571594-ef9dd925-2750-4a35-b306-cd0fe4456de3.jpeg",
+      "type": "podcast",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/6966aba40b081bb8b92e4a16/e/6b216526c923f293a16cc2a3/media.mp3",
+      "duration": "1:33:05"
+    },
+    {
+      "id": "a9d09e55a7d1",
+      "title": "Test du Duux Bora 30 L - du linge dans le salon, de l’humidité à la cave",
+      "description": "Le déshumidificateur Duux Bora 30 L, qui retire jusqu'à 30 litres d'eau par jour, a fait passer un atelier au sous-sol de 60-64 % d'humidité à 46 % en quelques jours. Il pèse 16,5 kg, a un bac de 4 litres, une appli, mais chauffe la pièce d'environ 3 °C et reste audible.",
+      "link": "https://korben.info/test-du-duux-bora-30-l-du-linge-dans-le-salon-de-lhumidite-a-la-cave.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-15T13:46:26.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/test-du-duux-bora-30-l-du-linge-dans-le-salon-de-lhumidite-a-la-cave/test-du-duux-bora-30-l-du-linge-dans-le-salon-de-lhumidite-a-la-cave-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "00c0eb4255f6",
+      "title": "WeftCut - Comment déléguer votre montage vidéo à l'IA",
+      "description": "Un logiciel de montage libre qui n'embarque aucun modèle d'IA mais laisse Claude Code ou Codex piloter sa timeline. Leurs modifications se relisent après coup et s'annulent en bloc, à quelques réglages près.",
+      "link": "https://korben.info/weftcut-monteur-video-agent-mcp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-15T10:24:01.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/weftcut-monteur-video-agent-mcp/weftcut-monteur-video-agent-mcp-1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "73ed545ab07a",
+      "title": "JellyBox - Votre musique auto-hébergée sur tous vos écrans",
+      "description": "Un client gratuit et libre pour Jellyfin, Emby et Navidrome, du téléphone à la voiture. Deux envois sont actifs par défaut, et l'accès distant simplifié n'affiche aucun tarif.",
+      "link": "https://korben.info/jellyboxplayer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-15T08:56:51.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/jellyboxplayer/jellyboxplayer-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "efe6b3152295",
+      "title": "OpenMRS - Le dossier médical libre des cliniques et des hôpitaux",
+      "description": "OpenMRS, le dossier patient libre né au Kenya pour suivre les malades du VIH, revendique plus de 8 000 établissements. Démo, Docker et vrai coût d'un logiciel gratuit.",
+      "link": "https://korben.info/openmrs-dossier-medical-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-15T08:43:05.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/openmrs-dossier-medical-open-source/openmrs-dossier-medical-open-source-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "f2b098c0e572",
+      "title": "En B2B, et si vous écriviez un livre blanc pour un seul client ?",
+      "description": "Les livres blancs B2B doivent évoluer. Face à l’IA et à la lassitude des lecteurs, pourquoi continuer à réclamer des adresses e-mail en échange de contenus génériques ? Je propose de les personnaliser selon les besoins précis des clients, en mobilisant les équipes commerciales pour réinventer durablement la relation client. The post En B2B, et si vous écriviez un livre blanc pour un seul client ? appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/livre-blanc-b2b-personnalise/",
+      "pubDate": "2026-12-15T06:58:31.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://oliviersauvage.com/wp-content/uploads/2026/12/livre-blanc-b2b-personnalise-fr-1024x576.png",
+      "type": "blog"
+    },
+    {
       "id": "6935debf469f",
       "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
       "description": "",
