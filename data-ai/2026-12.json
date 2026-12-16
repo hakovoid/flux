@@ -2,6 +2,34 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "b9e09e746230",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "c2ddc513f518",
+      "title": "Air-gapped AI: How it works, security benefits, and limitations",
+      "description": "Air-gapped AI: How it works, security benefits, and limitations",
+      "link": "https://cohere.com/blog/air-gapped-ai",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/00e74a8ca6acadb51ba3f5327cf9e92a5766c636-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+      "type": "blog"
+    },
+    {
       "id": "6b2e7b3a5c37",
       "title": "Lyria 4: Evolving music generation into co-production",
       "description": "",
