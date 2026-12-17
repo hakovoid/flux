@@ -2,6 +2,217 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "8a190ca25d01",
+      "title": "L’IA, un formidable outil d’innovation, pas de dégraissage",
+      "description": "Un client appelle pour un produit qui manque au catalogue. Et si cet appel vous aidait à inventer votre offre ? De retour d’Innovation B2B, je raconte comment des entreprises se servent de l’IA pour créer des services et pourquoi le temps gagné individuellement ne profite pas toujours à l’entreprise. The post L’IA, un formidable outil d’innovation, pas de dégraissage appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/ia-innovation-entreprise/",
+      "pubDate": "2026-12-17T10:14:26.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://oliviersauvage.com/wp-content/uploads/2026/12/B2Biz-Markus-FR-Paysage-V2.mp4",
+      "type": "blog"
+    },
+    {
+      "id": "eed2f54d8b12",
+      "title": "Le cyberdeck Polly Pocket",
+      "description": "Chaos Theory a glissé un Raspberry Pi 4, un clavier mécanique et une trackball dans un sac Polly Pocket. Fichiers et tutoriel sont gratuits, mais il faudra imprimante 3D, fer à souder et patience.",
+      "link": "https://korben.info/cyberdeck-polly-pocket.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-17T07:33:25.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_1084163788360132974_hu_9b916d1eee581912.webp",
+      "type": "blog"
+    },
+    {
+      "id": "d68dd4918102",
+      "title": "Windows 11 - La connexion VPN arrive dans la recherche",
+      "description": "Microsoft teste dans le canal Insider Experimental une action qui connecte un VPN depuis la recherche de Windows 11. Reste à savoir quels VPN elle reconnaîtra.",
+      "link": "https://korben.info/windows-11-vpn-recherche.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-17T07:25:28.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/windows-11-vpn-recherche/windows-11-vpn-recherche-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "177237611084",
+      "title": "En 2027, votre sécurité sur Internet ne doit plus être une option #sponso",
+      "description": "Les fuites de données ne s'arrêteront pas en 2027. Ménage numérique, double authentification, mises à jour et VPN : de quoi limiter la casse, avec les nouveautés Surfshark.",
+      "link": "https://korben.info/votre-securite-ne-doit-plus-etre-une-option.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-17T07:04:53.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/votre-securite-ne-doit-plus-etre-une-option/votre-securite-ne-doit-plus-etre-une-option-1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "174860428709",
+      "title": "Anna's Archive, coupé de ses serveurs, annonce sa probable fin",
+      "description": "Coupée de ses serveurs, la bibliothèque fantôme annonce sa fin probable. Les dons ne seront pas remboursés, et une clé PGP doit authentifier toute annonce officielle.",
+      "link": "https://korben.info/annas-archive-fermeture.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-17T07:04:27.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/annas-archive-fermeture/annas-archive-fermeture-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "465b6bc916fc",
+      "title": "Liens Tech - Décembre 2026",
+      "description": "Décembre : un outil de test et suivi de vitesse réseau, un concepteur visuel d'architectures réseau, une plateforme de sauvegarde chiffrée, un outil de gestion de projet, un tracker nutrition et fitness et une veille cybersécurité française, avec une liste d'apps macOS open source en bonus.",
+      "link": "https://domopi.eu/liens-tech-decembre-2026/",
+      "pubDate": "2026-12-17T06:45:07.000Z",
+      "source": "DomoPi",
+      "sourceUrl": "https://domopi.eu/rss/",
+      "categories": [
+        "DevOps",
+        "Cybersécurité"
+      ],
+      "image": "https://domopi.eu/content/images/2025/10/liens-tech-1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "60b4887e3d36",
+      "title": "Prélèvement apple.com/bill Cork - Qu'avez-vous payé ?",
+      "description": "Prélèvement apple.com/bill ou Apple Cork sur votre relevé ? Comment identifier l'achat exact, résilier un abonnement ou demander un remboursement.",
+      "link": "https://korben.info/apple-com-bill-cork-prelevement-inconnu-iphone.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-17T06:30:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/img/logo-small.svg",
+      "type": "blog"
+    },
+    {
+      "id": "c75cd88ae905",
+      "title": "Jensen's worst month just got even worse...",
+      "description": "",
+      "link": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+      "pubDate": "2026-12-16T21:15:00.000Z",
+      "source": "Fireship",
+      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9be6a15aab1e",
+      "title": "Apple reporte les fonctions de sa Watch qui écoutent aussi les voisins",
+      "description": "Apple repousse la sortie publique de Siri Recap et Live Rewind, deux fonctions de l'Apple Watch qui transcrivent en texte les conversations entendues, attendues le 14 décembre avec watchOS 27.3. Un journaliste de 404 Media a obtenu le résumé de discussions de clients d'un café. Les fonctions restent en bêta.",
+      "link": "https://korben.info/apple-reporte-les-fonctions-de-sa-watch-qui-ecoutent-aussi-les-voisins.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-16T16:36:56.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/apple-reporte-les-fonctions-de-sa-watch-qui-ecoutent-aussi-les-voisins/apple-reporte-les-fonctions-de-sa-watch-qui-ecoutent-aussi-les-voisins-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "ff50b158cad2",
+      "title": "llama.cpp - Deux options pour faire tenir plus de contexte",
+      "description": "Deux options suffisent pour compresser le cache de llama.cpp et faire tenir presque deux fois plus de contexte dans la même mémoire, sur la carte graphique de XDA comme sur notre Mac M1 d'essai. La génération ralentit un peu sur ce Mac, et deux modèles Gemma 4 encaissent mal le réglage.",
+      "link": "https://korben.info/llama-cpp-contexte-double-gpu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-16T16:27:52.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/llama-cpp-contexte-double-gpu/llama-cpp-contexte-double-gpu-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "1aaf56c48bb3",
+      "title": "Donkey Kong Bananza recompilé pour PC",
+      "description": "Encore expérimental, DKB Recomp 0.7.0 fait tourner Donkey Kong Bananza en natif sur PC, avec XeSS, Reflex et DLSS. Mais le jeu, il faut l'extraire soi-même d'une Switch 2 exploitée.",
+      "link": "https://korben.info/donkey-kong-bananza-portage-pc.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-16T16:09:01.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/donkey-kong-bananza-portage-pc/donkey-kong-bananza-portage-pc-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "f6907b3af66c",
+      "title": "Quand votre MacBook Air trahit vos frappes sur le clavier",
+      "description": "Sur les MacBook Air M3 à M5, un programme lancé depuis le compte administrateur connecté peut deviner vos frappes via le capteur de mouvement, sans invite. Sur un Air M5, l'accès restait ouvert sous macOS 27.3 le 15 décembre.",
+      "link": "https://korben.info/keytremor-macbook-accelerometre-clavier.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-16T15:18:58.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/keytremor-macbook-accelerometre-clavier/keytremor-macbook-accelerometre-clavier-1.gif",
+      "type": "blog"
+    },
+    {
+      "id": "ae1a1d0ee195",
+      "title": "La Clause de Souveraineté Ultime : un bon mécanisme contractuel, une promesse à tester",
+      "description": "Avec cette clause de souveraineté ultime, la question à se poser avant de signer un contrat cloud “souverain” dorénavant ne serait donc plus seulement “Où sont mes données aujourd’hui ?”, mais “Qu’est-ce qui est écrit dans mon contrat pour le jour où mon fournisseur change de mains ?”",
+      "link": "https://blog.octo.com/la-clause-de-souverainete-ultime--un-bon-mecanisme-contractuel-une-promesse-a-tester",
+      "pubDate": "2026-12-16T15:03:54.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "bd7a50edd5fd",
+      "title": "The G-Lab Keyz Elite - trois claviers mécaniques hot-swap de 80 à 110 euros",
+      "description": "The G-Lab propose trois claviers mécaniques hot-swap sans fil Keyz Elite : le 200 BW (65 %, 69 touches, 79,99 €), le 300 GRW (75 %, 83 touches, 89,99 €) et le 450 WB (96 %, 98 touches, écran LCD, 109,99 €). Tous ont des switchs linéaires, un montage gasket, une batterie de 4 000 mAh et trois modes de connexion.",
+      "link": "https://korben.info/the-g-lab-keyz-elite-trois-claviers-mecaniques-hot-swap-de-80-a-110-euros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-16T15:00:53.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/the-g-lab-keyz-elite-trois-claviers-mecaniques-hot-swap-de-80-a-110-euros/the-g-lab-keyz-elite-trois-claviers-mecaniques-hot-swap-de-80-a-110-euros-1.png",
+      "type": "blog"
+    },
+    {
       "id": "99669c65c295",
       "title": "App Xbox PC réécrite en Rust - -2 sec de démarrage et +70 % de mémoire en moins",
       "description": "Les Insiders peuvent essayer une app Xbox PC réécrite en Rust qui s'affiche en 1,7 seconde selon Microsoft. Ses chiffres sont internes, et un essai extérieur signale des fermetures.",

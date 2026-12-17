@@ -2,6 +2,90 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "a9e79e8ade0e",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "28b4979982fe",
+      "title": "Introducing North Code: The sovereign AI coding platform, built for enterprise control",
+      "description": "With North Code, agents build and review code, catch vulnerabilities, and run on the models your company chooses.",
+      "link": "https://cohere.com/blog/introducing-north-code",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/60877ad7947c2976a3c39ea36a1007bc28868d6b-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "f2fa605e58ec",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "description": "",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "pubDate": "2026-12-16T20:03:38.000Z",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "type": "blog"
+    },
+    {
+      "id": "ec20092f3711",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "description": "",
+      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "pubDate": "2026-12-16T16:00:35.000Z",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+      "type": "blog"
+    },
+    {
+      "id": "ebba7d7b1d91",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "pubDate": "2026-12-16T16:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
+      "id": "b274f631b750",
+      "title": "Hugging Face Memo Series",
+      "description": "",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "pubDate": "2026-12-16T12:20:44.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
+      "type": "blog"
+    },
+    {
       "id": "b9e09e746230",
       "title": "How Deutsche Telekom turns conversation into connection",
       "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -27,6 +111,76 @@
         "IA"
       ],
       "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/00e74a8ca6acadb51ba3f5327cf9e92a5766c636-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "620dd4cd8a62",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "description": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "21f8014500f7",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "description": "",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
+      "type": "blog"
+    },
+    {
+      "id": "cf141fdc12f8",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "description": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "source": "Anthropic News",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "1db17f983992",
+      "title": "Parse 5.1 — faster, smarter enterprise parsing in 80 languages.",
+      "description": "Parse 5.1 — faster, smarter enterprise parsing in 80 languages.",
+      "link": "https://cohere.com/blog/parse-5-1",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/5357cc605f9302e2549d702bb94387dae4f82424-9044x5064.png?rect=0,158,9044,4748&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "a378ea9f2bca",
+      "title": "Improving AI productivity: How exceptions reveal opportunities to save more time",
+      "description": "Improving AI productivity: How exceptions reveal opportunities to save more time",
+      "link": "https://cohere.com/blog/ai-workflow-exceptions",
+      "pubDate": "2026-12-16T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/23db1aa77c89deab03a0cdeaa35378eb7da99342-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
       "type": "blog"
     },
     {
