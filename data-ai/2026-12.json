@@ -2,6 +2,118 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "bfb1dfb3f52a",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "description": "",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "pubDate": "2026-12-18T05:00:13.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "26040c66e29c",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "description": "",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "pubDate": "2026-12-17T19:24:18.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+      "type": "blog"
+    },
+    {
+      "id": "ee706ac25855",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "description": "",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "pubDate": "2026-12-17T17:52:43.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+      "type": "blog"
+    },
+    {
+      "id": "87588e29dd02",
+      "title": "Global post-election report",
+      "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "link": "https://openai.com/index/global-post-election-report",
+      "pubDate": "2026-12-17T17:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "c55ac896ce09",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "description": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "pubDate": "2026-12-17T17:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
+      "id": "e5453592470c",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "pubDate": "2026-12-17T17:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
+      "type": "blog"
+    },
+    {
+      "id": "5780ebee5f59",
+      "title": "What artists taught us about creative tools in 2026",
+      "description": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "pubDate": "2026-12-17T14:00:00.000Z",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
+      "type": "blog"
+    },
+    {
+      "id": "12be5a024826",
+      "title": "Mistral 5. Nano and Flash",
+      "description": "Mistral 5. Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5",
+      "pubDate": "2026-12-17T12:00:06.000Z",
+      "source": "Mistral AI",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+      "type": "blog"
+    },
+    {
       "id": "a9e79e8ade0e",
       "title": "PerfectTed is making AI everyone’s advantage",
       "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -27,6 +139,76 @@
         "IA"
       ],
       "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/60877ad7947c2976a3c39ea36a1007bc28868d6b-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "995fb32450b5",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "description": "",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+      "type": "blog"
+    },
+    {
+      "id": "41ca1e71c1d1",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "description": "",
+      "link": "https://huggingface.co/blog/smolswarm",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+      "type": "blog"
+    },
+    {
+      "id": "699859a80f98",
+      "title": "Introducing Claude Conjectures",
+      "description": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
+      "link": "https://www.anthropic.com/conjectures",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "source": "Anthropic News",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "925dc948ba4a",
+      "title": "Video interview: Why AMD partners with Cohere",
+      "description": "Video interview: Why AMD partners with Cohere",
+      "link": "https://cohere.com/blog/video-interview-amd-cohere",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/9e737067a537ef4bcf7bd3b9faa22320bb3dd7c6-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "3e248bcef922",
+      "title": "How AI amplifies what makes us unique",
+      "description": "How AI amplifies what makes us unique",
+      "link": "https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/2648f3060896bd690427f266b8a91e9692fb9381-7008x3942.png?rect=0,132,7008,3679&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
       "type": "blog"
     },
     {
