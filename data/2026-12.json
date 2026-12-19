@@ -2,6 +2,190 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "c3d91f84e69c",
+      "title": "Origami Studio est libre, mais pas encore dispo ailleurs que sous Mac",
+      "description": "Meta publie le code d'Origami Studio sous licence Apache 2.0. Les forks sont permis, mais la compilation fournie exige un Mac Apple silicon.",
+      "link": "https://korben.info/origami-studio-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-19T07:30:08.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/origami-studio-open-source/origami-studio-open-source-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "ba1ee4e0ec55",
+      "title": "Computers have 11 years left to learn how to count...",
+      "description": "",
+      "link": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+      "pubDate": "2026-12-18T17:06:49.000Z",
+      "source": "Fireship",
+      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3dd9a1a0824e",
+      "title": "RPG MO : on a reconstruit un wiki entier sans écrire une ligne de code (l'IA, si)",
+      "description": "La « boîte noire » du code compilé n'est qu'un mythe. Cette démo prouve qu'une IA peut explorer, décoder et reconstruire un wiki de 1 500 pages directement depuis le code d'un jeu, sans une seule ligne de code humaine. Compiler ne protège plus !",
+      "link": "https://blog.octo.com/rpg-mo--on-a-reconstruit-un-wiki-entier-sans-ecrire-une-ligne-de-code-(lia-si)",
+      "pubDate": "2026-12-18T16:46:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b45044f33fc8",
+      "title": "hotd0g - Une faille iPhone ouvre vos photos aux apps piégées",
+      "description": "Déposée sur GitHub avec son code le 11 décembre, la faille hotd0g permet à une app installée puis lancée de lire vos photos et les données des autres apps. Aucun correctif identifié pour l'instant.",
+      "link": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-18T15:31:27.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/hotd0g-faille-ios-siri-raccourcis/hotd0g-faille-ios-siri-raccourcis-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "3a62ec87644b",
+      "title": "TableTop-Beamer - Pour animer vos jeux de plateau",
+      "description": "TableTop-Beamer anime vos plateaux avec un projecteur courte focale au plafond, un Raspberry Pi et un PC sous Linux ou Windows. Caméra et adversaire IA sont réservés à Nemesis et Nemesis: Lockdown.",
+      "link": "https://korben.info/tabletop-beamer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-18T15:04:25.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/tabletop-beamer/tabletop-beamer-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "d22e44962b25",
+      "title": "Enshittification Index - Quand les services web empirent",
+      "description": "Un site recense 477 dégradations de services en ligne, datées et sourcées avec des liens d'archives. Six fiches tirées au hasard tiennent face à leurs sources.",
+      "link": "https://korben.info/everything-is-shit-now-enshittification.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-18T14:49:21.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/everything-is-shit-now-enshittification/everything-is-shit-now-enshittification-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "c1b56258b839",
+      "title": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
+      "description": "L'EFF sort une extension libre qui retire les résumés IA de Google et Bing en modifiant l'adresse de recherche. Côté Google, l'astuce n'a rien d'officiel.",
+      "link": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-18T14:24:19.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/eff-just-the-links-resumes-ia/eff-just-the-links-resumes-ia-2.png",
+      "type": "blog"
+    },
+    {
+      "id": "a8d2300705ba",
+      "title": "Retour sur le Databricks Data + AI World Tour Paris 2026",
+      "description": "Le 8 décembre dernier, j'ai assisté au Databricks Data + AI World Tour Paris 2026 à Paris La Défense Arena. C'était ma première participation à cet événement consacré à la data et à l'intelligence artificielle, des plateformes aux agents. Voici ce que je retiens de cette journée.",
+      "link": "https://blog.octo.com/retour-sur-le-databricks-data-+-ai-world-tour-paris-2026",
+      "pubDate": "2026-12-18T14:14:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5839aba4041c",
+      "title": "Test du SanDisk Extreme PRO V3, 2 To en USB4 pour les gros transferts",
+      "description": "Le SanDisk Extreme PRO Portable SSD V3 en 2 To fonctionne en USB4 à 40 Gbit/s, avec des débits annoncés jusqu'à 4 000 Mo/s en lecture et 3 800 Mo/s en écriture, et environ 2 500 Mo/s constatés. Il pèse 65 g, est certifié IP65, résiste à 3 m de chute, offre un chiffrement AES 256 bits et 5 ans de garantie.",
+      "link": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-18T13:58:06.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts-2.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "c3428ac1bf10",
+      "title": "macOS sur Raspberry Pi 5 - Le doute tombe, la lenteur reste",
+      "description": "Jeff Geerling a fait démarrer macOS 27.2 sur son Raspberry Pi 5 avec Project Malum, à 1 ou 2 images par seconde au départ. Le nouvel installateur, qui exige un Mac Apple silicon, n'a pas encore été essayé sur un vrai disque.",
+      "link": "https://korben.info/projectmalum-macos-raspberry-pi-5.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-18T12:02:32.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_15472591013049988452_hu_a79c97b2b5867806.webp",
+      "type": "blog"
+    },
+    {
+      "id": "6c8186aa5e67",
+      "title": "Mes pages vues explosaient. Mais qui lisait vraiment le site ?",
+      "description": "Mon trafic grimpait, mes visiteurs uniques non. Une fois les robots vérifiés mis de côté, Meta-WebIndexer pesait à lui seul un tiers des pages servies. Voici comment faire le tri chez vous.",
+      "link": "https://korben.info/meta-webindexer-stats-gonflees.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-18T10:47:01.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/meta-webindexer-stats-gonflees/meta-webindexer-stats-gonflees-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "6b89ef8129dc",
+      "title": "GPT 6-3 recolle les papiers déchiquetés d'Epstein",
+      "description": "Un développeur dit avoir replacé avec GPT-6.3 Astra 8 768 pièces des papiers déchiquetés d'Epstein. Son comparatif avec le FBI ne repose pas sur la même base, et des lamelles semblent mal placées.",
+      "link": "https://korben.info/epstein-papiers-dechiquetes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-18T10:17:45.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/epstein-papiers-dechiquetes-ia/epstein-papiers-dechiquetes-ia-1.png",
+      "type": "blog"
+    },
+    {
       "id": "62f09974bdb5",
       "title": "macOS livrait son trousseau Système à tout programme local qui en faisait la demande",
       "description": "Le service securityd remettait la clé maître du trousseau Système à n'importe quel programme local, sans mot de passe. Apple a corrigé la faille dans macOS 27.3 — et non, ce ne sont pas vos mots de passe Safari qui étaient en jeu.",
