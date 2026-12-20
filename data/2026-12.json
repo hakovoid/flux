@@ -2,6 +2,21 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "096954f553b5",
+      "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
+      "description": "Les auteurs qui poursuivent Meta l'accusent d'avoir redistribué des livres piratés en les téléchargeant via BitTorrent. Meta a jusqu'au 12 janvier pour répondre.",
+      "link": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-19T18:13:40.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/meta-seeder-annas-archive/meta-seeder-annas-archive-1.png",
+      "type": "blog"
+    },
+    {
       "id": "c3d91f84e69c",
       "title": "Origami Studio est libre, mais pas encore dispo ailleurs que sous Mac",
       "description": "Meta publie le code d'Origami Studio sous licence Apache 2.0. Les forks sont permis, mais la compilation fournie exige un Mac Apple silicon.",
