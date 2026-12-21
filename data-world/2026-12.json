@@ -2,6 +2,125 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "1744714446f6",
+      "title": "Twig 3.32.1 released",
+      "description": "Twig 3.32.1 is a security release that fixes four vulnerabilities. Upgrade now if you render untrusted templates in the sandbox, especially from an asynchronous server, or if you rely on the autoescape tag around macros or embed tags. High The deprecated…",
+      "link": "https://symfony.com/blog/twig-3-32-1-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-21T08:28:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://symfony.com/og/blog/twig-3-32-1-released.png",
+      "type": "blog"
+    },
+    {
+      "id": "cbef43131e16",
+      "title": "CVE-2026-156288 Sandbox `__toString()` policy bypass via the array union and arithmetic operators",
+      "description": "Affected versions Twig versions <3.32.1 are affected by this security issue. The issue has been fixed in Twig 3.32.1. Description When the sandbox is enabled, Twig checks that the security policy allows the __toString() method of an object before converting…",
+      "link": "https://symfony.com/blog/cve-2026-156288-sandbox-tostring-policy-bypass-via-the-array-union-and-arithmetic-operators?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-21T08:13:11.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://symfony.com/og/blog/cve-2026-156288-sandbox-tostring-policy-bypass-via-the-array-union-and-arithmetic-operators.png",
+      "type": "blog"
+    },
+    {
+      "id": "989a0336ca0f",
+      "title": "CVE-2026-156287 Sandbox bypass when renders that use the `sandbox` tag or a sandboxed `include()` run interleaved",
+      "description": "Affected versions Twig versions <3.32.1 are affected by this security issue. The issue has been fixed in Twig 3.32.1. Description The deprecated sandbox tag and the deprecated sandboxed argument of the include() function enabled the sandbox with a single…",
+      "link": "https://symfony.com/blog/cve-2026-156287-sandbox-bypass-when-renders-that-use-the-sandbox-tag-or-a-sandboxed-include-run-interleaved?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-21T08:13:10.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://symfony.com/og/blog/cve-2026-156287-sandbox-bypass-when-renders-that-use-the-sandbox-tag-or-a-sandboxed-include-run-interleaved.png",
+      "type": "blog"
+    },
+    {
+      "id": "a96486c69f28",
+      "title": "CVE-2026-156286 Macros, and blocks defined in macros, ignore the strategy of an enclosing autoescape tag",
+      "description": "Affected versions Twig versions <3.32.1 are affected by this security issue. The issue has been fixed in Twig 3.32.1. Description A macro defined inside an autoescape tag was escaped with the default strategy of the template, and ignored that tag:…",
+      "link": "https://symfony.com/blog/cve-2026-156286-macros-and-blocks-defined-in-macros-ignore-the-strategy-of-an-enclosing-autoescape-tag?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-21T08:13:10.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://symfony.com/og/blog/cve-2026-156286-macros-and-blocks-defined-in-macros-ignore-the-strategy-of-an-enclosing-autoescape-tag.png",
+      "type": "blog"
+    },
+    {
+      "id": "c3cf067fa267",
+      "title": "CVE-2026-156285 Blocks of embed tags ignore the strategy of an enclosing autoescape tag",
+      "description": "Affected versions Twig versions <3.32.1 are affected by this security issue. The issue has been fixed in Twig 3.32.1. Description The blocks of an embed tag were escaped with the default strategy of the template, and ignored an enclosing autoescape…",
+      "link": "https://symfony.com/blog/cve-2026-156285-blocks-of-embed-tags-ignore-the-strategy-of-an-enclosing-autoescape-tag?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-21T08:13:10.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://symfony.com/og/blog/cve-2026-156285-blocks-of-embed-tags-ignore-the-strategy-of-an-enclosing-autoescape-tag.png",
+      "type": "blog"
+    },
+    {
+      "id": "a20098a32388",
+      "title": "Get Free Lifetime Access to Our Premium Resources",
+      "description": "(only 15 spots available)",
+      "link": "https://blog.dailydoseofds.com/p/get-free-lifetime-access-to-our-premium-996",
+      "pubDate": "2026-12-21T01:01:57.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!HI3p!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2149a8ff-5e8f-4a74-a1f6-eb2484f08a7d_1200x1200.webp",
+      "type": "blog"
+    },
+    {
+      "id": "e006ff0f05c8",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "description": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new…",
+      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "pubDate": "2026-12-20T22:50:17.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "16a644b74bba",
+      "title": "DDEV: Docker-Powered Local Development Without the Docker Headaches",
+      "description": "Over the last few months I've written about a handful of local development tools here on the blog. Some run PHP natively on your machine, like Flock. Some use lightweight containers, like Lerd, which I run every day on Linux. They all chase the same goal: getting you from git clone to a working site...",
+      "link": "https://phparch.com/blog/ddev-docker-powered-local-development-without-the-docker-headaches",
+      "pubDate": "2026-12-20T16:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://cdn.phparch-assets.com/blog/iZinU5LafH4khyh1ntUTkAilZfO4cFE2WLbVe7Kc.png",
+      "type": "blog"
+    },
+    {
       "id": "33b009c83925",
       "title": "A Week of Symfony #1042 (December 14–20, 2026)",
       "description": "This week, Symfony 5.4.59, 6.4.53, 7.4.27, 8.1.15, and 8.2.2 maintenance versions were released, along with Symfony UX 3.9.1 and 2.36.5. Meanwhile, the upcoming Symfony 8.3 version added a #[RedirectFrom] attribute to the Routing component, allowed selecting…",

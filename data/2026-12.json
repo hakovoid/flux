@@ -2,6 +2,141 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "315a463ff40b",
+      "title": "Nostalgie numérique",
+      "description": "C’est comme s’il y avait une prise de conscience collective, qui se matérialisait peu à peu, par différentes touches, aussi bien en Europe qu’aux USA. J’ai compilé quelques liens : Internet Friends, une BD par XKCD bourrée de nostalgie sur les temps anciens du Web, le déferlement de l’IA et l’amitié. C’est un poil trop long et américano-centré (heureusement on a ExplainXKCD.com pour tout expliquer), mais c’est comme souvent très bien vu. Wikimedia.org, sur sa page de dons, explique que…",
+      "link": "https://standblog.org/blog/post/2026/12/21/Nostalgie-numerique",
+      "pubDate": "2026-12-21T09:30:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c2b49b506a73",
+      "title": "Saarbar - Le chien de garde de vos dépendances, chez vous",
+      "description": "J’ai fait passer Saarbar sur le code de mon nouveau projet : installation depuis les sources, accès en lecture seule au dépôt, sept avis remontés, et ce qu’il apporte face à npm audit et Dependabot.",
+      "link": "https://korben.info/saarbar-veille-vulnerabilites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-21T08:00:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/saarbar-veille-vulnerabilites/saarbar-veille-vulnerabilites-1-40f42519.png",
+      "type": "blog"
+    },
+    {
+      "id": "2c7ce45b733b",
+      "title": "Un patch pour détecter la nourriture avariée mieux que ne le ferait votre nez",
+      "description": "Des chercheurs de Caltech ont conçu un patch qui évalue en labo l'altération d'un aliment par simple contact. Sa capacité à repérer les pathogènes n'est pas démontrée : au réveillon, ce sont encore la DLC et la conservation au froid qui comptent.",
+      "link": "https://korben.info/capteur-aliments-avaries.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-20T16:57:58.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/capteur-aliments-avaries/capteur-aliments-avaries-1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "0b251330e6ad",
+      "title": "Yuri's Revenge - Le jeu refait à l'octet près grâce à l'IA",
+      "description": "Pas un code officiel d'EA : une décompilation menée avec des agents Claude, fonction par fonction. L'exécutable identique exige les ressources de votre copie.",
+      "link": "https://korben.info/yuris-revenge-code-source-reconstruit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-20T16:32:40.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/hqdefault_13002074975170303527_hu_b0ac93b2bcef6801.webp",
+      "type": "blog"
+    },
+    {
+      "id": "53fba57f71c2",
+      "title": "SpannerCG ou CodeGraph - Quel graphe de code pour vos agents ?",
+      "description": "Google annonce jusqu'à 50 % de tokens en moins pour les agents de code avec SpannerCG, qui partage l'index d'une équipe dans Spanner, un service payant. En solo, CodeGraph a indexé et servi le même petit projet lors de notre essai.",
+      "link": "https://korben.info/google-code-graph-agents-tokens.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-20T16:00:31.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/google-code-graph-agents-tokens/google-code-graph-agents-tokens-1.png",
+      "type": "blog"
+    },
+    {
+      "id": "2ff508355b78",
+      "title": "Bield - Pour gérer au même endroit vos machines Tailscale ou Headscale",
+      "description": "Bield réunit l'état, la santé, le terminal et Docker de vos machines Tailscale ou Headscale. En échange, ses admins ont un shell sur chaque machine qu'il joint en SSH.",
+      "link": "https://korben.info/bield-tableau-de-bord-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-20T15:43:49.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/bield-tableau-de-bord-tailscale/bield-tableau-de-bord-tailscale-1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "6c72b6b65074",
+      "title": "OpenBattlenet - Un Battle.net libre sous Linux, à vos risques et périls",
+      "description": "Le créateur de GE-Proton publie un launcher Battle.net libre pour Linux. Il se passe de l'appli officielle, mais Blizzard ne l'autorise pas et votre compte reste exposé.",
+      "link": "https://korben.info/openbattlenet-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-20T15:11:22.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/openbattlenet-linux/openbattlenet-linux-1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "c6b302e83ab4",
+      "title": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
+      "description": "Une refonte HD du Mortal Kombat d'arcade de 1992, faite par des fans, est sur GitHub avec Reptile jouable. Ce sont des exécutables en preview, sans code source ni licence déclarée, et le paquet Linux embarque déjà graphismes et sons.",
+      "link": "https://korben.info/mortal-kombat-platinum-remaster-fan.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-20T11:40:06.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_15319170466364515740_hu_def2142ab767b794.webp",
+      "type": "blog"
+    },
+    {
+      "id": "a07cf06468bf",
+      "title": "1Password - Un réglage pour ne pas faire fuiter vos adresses e-mails",
+      "description": "Selon Terra, une page web peut encore reconstituer vos adresses e-mail via le menu de l'extension 1Password. Voici le réglage à couper, et la réserve qui va avec.",
+      "link": "https://korben.info/1password-extension-emails-sites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-20T11:21:30.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/1password-extension-emails-sites/1password-extension-emails-sites-1.png",
+      "type": "blog"
+    },
+    {
       "id": "096954f553b5",
       "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
       "description": "Les auteurs qui poursuivent Meta l'accusent d'avoir redistribué des livres piratés en les téléchargeant via BitTorrent. Meta a jusqu'au 12 janvier pour répondre.",
