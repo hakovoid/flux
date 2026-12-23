@@ -2,6 +2,111 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "6dd4e78b95ac",
+      "title": "La petite feuille à coller sur le frigo de vos parents à Noël",
+      "description": "Une feuille A4 gratuite à imprimer pour vos parents : le premier geste en cas d'arnaque, de virus ou de panne, et les vrais numéros à appeler.",
+      "link": "https://korben.info/feuille-frigo-noel-arnaques-numeros-a-imprimer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-23T10:30:21.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/feuille-frigo-noel-arnaques-numeros-a-imprimer/feuille-frigo-noel-arnaques-numeros-a-imprimer-1-46f0c8ac.png",
+      "type": "blog"
+    },
+    {
+      "id": "1794dc4c2ff6",
+      "title": "ShieldBattery - Enfin un StarCraft en ligne sans lag",
+      "description": "Des fans ont ajouté à StarCraft le rollback des jeux de baston pour réduire le délai en ligne. C'est gratuit, et la version offerte du jeu suffit.",
+      "link": "https://korben.info/shieldbattery-starcraft.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-23T10:08:05.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_14640969338103832129_hu_cabe26567dfeb272.webp",
+      "type": "blog"
+    },
+    {
+      "id": "f45b53088c8e",
+      "title": "UTM 5 - Cassez vos VM sur Mac, puis revenez en arrière",
+      "description": "UTM 5 permet de revenir en arrière dans vos VM sur Mac. Avec le moteur d'Apple, snapshots et mode jetable exigent macOS 27, et le premier snapshot vous engage.",
+      "link": "https://korben.info/utm-5-snapshots-vm-jetables.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-23T09:53:16.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/utm-5-snapshots-vm-jetables/utm-5-snapshots-vm-jetables-1-035d6e08.webp",
+      "type": "blog"
+    },
+    {
+      "id": "23a1477c7f47",
+      "title": "NVIDIA App - Quand une simple capture d'écran matraque votre SSD",
+      "description": "Après une capture, l'overlay de NVIDIA App peut réindexer toute votre galerie au lancement suivant. Voici comment vérifier et limiter la casse.",
+      "link": "https://korben.info/nvidia-app-capture-reindexation.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-23T09:34:46.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/nvidia-app-capture-reindexation/nvidia-app-capture-reindexation-1-2d91dc54.png",
+      "type": "blog"
+    },
+    {
+      "id": "7d892fd6ae78",
+      "title": "USTM-1 - Le chatbot grognon qui tient dans une Casio",
+      "description": "USTM-1 loge 155 472 paramètres dans une Casio fx-9750GIII. À l'essai sur PC, il râle très bien, mais n'a jamais su redire un prénom donné juste avant.",
+      "link": "https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-23T08:54:17.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio/ustm-1-chatbot-tsundere-calculatrice-casio-2-154c1cfd.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "0000221239c4",
+      "title": "Proxmox - Un simple accès console menait au root sur l'hôte",
+      "description": "Un compte limité à la console d'un conteneur Proxmox pouvait devenir root sur l'hyperviseur. Le correctif est sorti le 22 décembre : qui est exposé, quelles versions vérifier et pourquoi n'utiliser que xterm.js ne suffit pas.",
+      "link": "https://korben.info/proxmox-cve-2026-157312-console-root.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-23T07:45:15.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/proxmox-cve-2026-157312-console-root/proxmox-cve-2026-157312-console-root-1-18ccdadc.png",
+      "type": "blog"
+    },
+    {
+      "id": "d4af70ba324f",
+      "title": "Anthropic's best model now comes with a very long naughty list...",
+      "description": "",
+      "link": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "pubDate": "2026-12-22T20:12:56.000Z",
+      "source": "Fireship",
+      "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "601666ec1f58",
       "title": "Fin 2026, où en est l’adoption de l’IA dans le développement logiciel ?",
       "description": "Usage, gain ressenti et gain mesuré, goulot de review, qualité du code, coûts et organisation : le point sur l'IA dans le développement logiciel à partir d'une quarantaine de sources datées de juillet à décembre 2026, avec cinq pistes à tester dans votre équipe.",
@@ -61,6 +166,21 @@
         "Web"
       ],
       "image": "https://korben.info/apple-premiers-bureaux-3d/apple-premiers-bureaux-3d-1-d9197192.png",
+      "type": "blog"
+    },
+    {
+      "id": "c18e97cb5182",
+      "title": "Recréer un \"system one model\" avec un LLM",
+      "description": "J’ai récemment parlé de Laya AI, un modèle open source de prise de décision, un system one model alternatif à Jev. Pour éviter de jongler avec divers services d’IA, je me suis demandé dans quelle mesure il était possible de reproduire le fonctionnement de ces modèles avec un LLM classique, type Claude ou Codex. Pour cela, nous allons reprendre l’exemple de l’article précédent et tenter de recréer la même API.",
+      "link": "https://www.jdecool.fr/blog/2026/12/22/recreer-un-system-one-model-avec-un-llm.html",
+      "pubDate": "2026-12-21T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://www.jdecool.fr/img/jdecool.jpg",
       "type": "blog"
     },
     {

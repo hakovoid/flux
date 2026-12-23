@@ -2,6 +2,104 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "485b3725f878",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "pubDate": "2026-12-22T19:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "3df0162a4f68",
+      "title": "Bringing real-time security oversight to AI agents",
+      "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "pubDate": "2026-12-22T14:02:46.000Z",
+      "source": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2a519ed88fc7",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "description": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+      "link": "https://mistral.ai/news/mistral-discovery",
+      "pubDate": "2026-12-22T12:00:42.000Z",
+      "source": "Mistral AI",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+      "type": "blog"
+    },
+    {
+      "id": "bcb138e27759",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "pubDate": "2026-12-22T12:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "f0d10c283149",
+      "title": "Opening an OpenAI Office in Canada",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "pubDate": "2026-12-22T00:00:00.000Z",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "type": "blog"
+    },
+    {
+      "id": "6502fab165bc",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "description": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+      "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "pubDate": "2026-12-22T00:00:00.000Z",
+      "source": "Anthropic Research",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "9f8e60d23c91",
+      "title": "From AI agents to human agency: four trends to watch in 2027",
+      "description": "2026 saw huge advances in AI agents. What will that mean for the future of work, workers, and human agency?",
+      "link": "https://cohere.com/blog/from-ai-agents-to-human-agency",
+      "pubDate": "2026-12-22T00:00:00.000Z",
+      "source": "Cohere",
+      "sourceUrl": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_cohere.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/8b94112c823c6bfd19b519426d6c8a3d0b196ab3-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+      "type": "blog"
+    },
+    {
       "id": "67626c11204e",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "description": "",
