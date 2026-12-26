@@ -2,6 +2,68 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "fae95ea18e64",
+      "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
+      "description": "Après cinq minutes avec GPT-4o, 29 % des participants d'une étude ont lâché une idée fausse ou bancale. Avec la consigne inverse, l'IA sait aussi nourrir les complots.",
+      "link": "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-26T08:40:03.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/ia-idees-fausses-cinq-minutes/ia-idees-fausses-cinq-minutes-2-b88ffbd9.png",
+      "type": "blog"
+    },
+    {
+      "id": "687da980f502",
+      "title": "Distrobox - Toutes les distros Linux dans votre terminal",
+      "description": "Distrobox 2.0, réécrit en Go, lance Fedora, Alpine, openSUSE ou Rocky Linux dans un conteneur Podman ou Docker, directement depuis votre terminal Linux.",
+      "link": "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-26T08:25:18.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/distrobox-linux-dans-terminal-linux/distrobox-linux-dans-terminal-linux-1-fc3b23ac.webp",
+      "type": "blog"
+    },
+    {
+      "id": "db92d27be12e",
+      "title": "Pour ne plus manquer les jeux gratuits d'Epic Games, Steam, GOG et itch.io",
+      "description": "Epic Games, Steam, GOG, itch.io : la page Jeux gratuits de korben.info classe les jeux offerts par heure de fin et se filtre selon votre machine.",
+      "link": "https://korben.info/page-jeux-gratuits-epic-steam-gog.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-26T07:43:25.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/page-jeux-gratuits-epic-steam-gog/page-jeux-gratuits-epic-steam-gog-2-4122ced5.png",
+      "type": "blog"
+    },
+    {
+      "id": "56e520e2d47d",
+      "title": "Ma veille de fin d'année 2026 (1/2) : quand écrire du code ne coûte plus rien",
+      "description": "Je me rappelle du film WarGames sorti en 1983 qui montre à l’écran l’intrusion d’un jeune pirate informatique dans un supercalculateur militaire qui simule des guerres nucléaires. Pensant jouer à un jeu vidéo, le pirate a failli déclencher une troisième guerre mondiale nucléaire. À cette époque, j’avais 8 ans et ce film m’a marqué pendant toute ma jeunesse. Je me disais que c’était un exploit qui ne pourrait pas arriver… jusqu’à cette année avec l’explosion des intrusions à l’aide d’outils mis…",
+      "link": "https://david.drugeon-hamon.bzh/blog/2026/12/veille-fin-annee/",
+      "pubDate": "2026-12-25T00:00:00.000Z",
+      "source": "David Drugeon-Hamon",
+      "sourceUrl": "https://david.drugeon-hamon.bzh/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": "https://david.drugeon-hamon.bzh/blog/2026/12/veille-fin-annee/banner.avif",
+      "type": "blog"
+    },
+    {
       "id": "b0bbb6ae8cb3",
       "title": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
       "description": "Kassis 1.2.0, mon app de dictée vocale locale pour Mac, refait son interface et accueille Cohere Transcribe 2, Whisper Turbo Q5, Hy-MT3 et Qwen 3.5.",
