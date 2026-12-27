@@ -2,6 +2,66 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "2b07c12a504e",
+      "title": "GTA San Andreas sur New 3DS - La 3D se paie en fluidité",
+      "description": "Un portage natif fait tourner San Andreas sur New 3DS modifiée, à 30 images par seconde maximum. Avec la 3D, ce plafond peut descendre à 20.",
+      "link": "https://korben.info/gta-san-andreas-new-3ds.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-27T09:01:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/gta-san-andreas-new-3ds/gta-san-andreas-new-3ds-2-5ad09ce8.png",
+      "type": "blog"
+    },
+    {
+      "id": "dfa939c36d69",
+      "title": "EZTV piraté - Si vous téléchargez un épisode en .zip, ne l'ouvrez surtout pas",
+      "description": "Sur le site de torrents EZTV, la plupart des liens contrôlés mènent à un ZIP piégé pour Windows. Comment le repérer, et que faire si vous avez lancé le programme.",
+      "link": "https://korben.info/eztv-pirate-malware-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-27T08:46:48.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/eztv-pirate-malware-windows/eztv-pirate-malware-windows-2-53ee2084.png",
+      "type": "blog"
+    },
+    {
+      "id": "25019f04743b",
+      "title": "Anyway - Vos MP3 et vos FLAC sur une vraie Game Boy",
+      "description": "La cartouche anyway fait lire vos MP3 et vos FLAC à une vraie Game Boy. C'est encore un prototype, et l'envoi vers l'UE n'est pas réglé.",
+      "link": "https://korben.info/game-boy-lecteur-mp3-flac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-27T08:05:09.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_13939140057862500764_hu_51198b64a41145c1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "5768f53e1a3f",
+      "title": "Bienvenue sur le nouveau Korben.info !",
+      "description": "Nouveau look, plein de nouveaux services, un dock imaginé par mon fiston et un robot à qui poser vos questions. Petit tour de ce qui change sur le site.",
+      "link": "https://korben.info/bienvenue-nouveau-korben-info.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-27T01:09:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/bienvenue-nouveau-korben-info/bienvenue-nouveau-korben-info-1-4212be03.png",
+      "type": "blog"
+    },
+    {
       "id": "fae95ea18e64",
       "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
       "description": "Après cinq minutes avec GPT-4o, 29 % des participants d'une étude ont lâché une idée fausse ou bancale. Avec la consigne inverse, l'IA sait aussi nourrir les complots.",
