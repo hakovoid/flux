@@ -2,6 +2,96 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "d3cd8bf42774",
+      "title": "Windows 3.1 - Le code source a fuité",
+      "description": "Un CD présenté comme le code source de Windows 3.1 pour OS/2 est en ligne. Des bidouilleurs l'ont déjà compilé, mais il reste sous copyright.",
+      "link": "https://korben.info/windows-3-1-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-28T08:44:53.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_4520815902726897905_hu_592976713e56e808.webp",
+      "type": "blog"
+    },
+    {
+      "id": "f5713a73d361",
+      "title": "Odysseus - Retrouvez les colonnes du Finder sous Linux",
+      "description": "Odysseus combine l'allure de Nautilus, la vue en colonnes du Finder et un double panneau. Le projet est tout jeune : commencez par des copies.",
+      "link": "https://korben.info/odysseus-gestionnaire-fichiers-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-28T08:08:30.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/odysseus-gestionnaire-fichiers-linux/odysseus-gestionnaire-fichiers-linux-2-456ce006.png",
+      "type": "blog"
+    },
+    {
+      "id": "79cb41a68243",
+      "title": "Dope OS - Doom dans un GIF, et comment y mettre votre jeu",
+      "description": "Renommez le GIF de Dope OS en .html et un Linux avec Doom démarre dans votre navigateur. Voici comment mettre votre programme dans un GIF, mini-jeu Korben à l'appui.",
+      "link": "https://korben.info/dope-os-linux-doom-gif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-28T07:44:27.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/dope-os-linux-doom-gif/dope-os-linux-doom-gif-2-8ce0c666.png",
+      "type": "blog"
+    },
+    {
+      "id": "378da61cc39b",
+      "title": "Caviar - Censurez vos PDF sans laisser le texte dessous",
+      "description": "Un rectangle noir dessiné sur un PDF peut laisser le texte copiable. Caviar refait chaque page en image sur Mac, mais la relecture vous revient.",
+      "link": "https://korben.info/caviar-caviardage-pdf-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-27T16:34:26.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/caviar-caviardage-pdf-mac/caviar-caviardage-pdf-mac-2-7636b7b8.png",
+      "type": "blog"
+    },
+    {
+      "id": "819602b9356e",
+      "title": "eMule Qt - Le Low ID n'est plus une fatalité",
+      "description": "Ce portage d'eMule relie deux clients Low ID compatibles sans ouvrir de port. Si vous y ajoutez un compte premium d'hébergeur, une case est à décocher.",
+      "link": "https://korben.info/emule-qt-nat-traversal.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-27T16:04:15.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/emule-qt-nat-traversal/emule-qt-nat-traversal-1-0f70a196.png",
+      "type": "blog"
+    },
+    {
+      "id": "63083fb9e522",
+      "title": "Steamgrator - Dark Souls III PC tourne sur une Switch 2 débridée",
+      "description": "Steamgrator connecte une Switch 2 débridée à Steam et lance certains jeux PC, dont Dark Souls III. Le jailbreak ns2jb exige un firmware 23.0.0 ou 23.0.1.",
+      "link": "https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-27T11:00:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/img/logo-small.svg",
+      "type": "blog"
+    },
+    {
       "id": "2b07c12a504e",
       "title": "GTA San Andreas sur New 3DS - La 3D se paie en fluidité",
       "description": "Un portage natif fait tourner San Andreas sur New 3DS modifiée, à 30 images par seconde maximum. Avec la 3D, ce plafond peut descendre à 20.",
