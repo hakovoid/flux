@@ -2,6 +2,128 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "ff8720db88d4",
+      "title": "Une antenne Starlink piratée en direct au 40C3",
+      "description": "Deux étudiants ont piraté une antenne Starlink sans la toucher, via un accès réseau direct. La faille est corrigée depuis mars, mais vérifiez un kit resté longtemps éteint.",
+      "link": "https://korben.info/starlink-terminal-40c3.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-29T08:40:14.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/starlink-terminal-40c3/starlink-terminal-40c3-1-328e914a.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "5d18996f4140",
+      "title": "Votre iPhone se remplit tout seul ? Jetez un œil à vos AirPods Pro 3",
+      "description": "Des iPhone entassent des copies du firmware des AirPods Pro 3 dans leurs « Données système ». Voici comment voir si le vôtre est touché, et ce que coûte la parade.",
+      "link": "https://korben.info/airpods-pro-3-bug-stockage-iphone.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-29T08:23:05.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/airpods-pro-3-bug-stockage-iphone/airpods-pro-3-bug-stockage-iphone-2-94efe9ba.png",
+      "type": "blog"
+    },
+    {
+      "id": "e74d988e6848",
+      "title": "J'ai testé Tinydroid, le Wine des applis Android",
+      "description": "Tinydroid lance des applis Android 11 sous Windows et Linux sans émuler un téléphone. Sur six applis libres essayées, quatre ont pris moins de 40 Mo de RAM, hors navigateur.",
+      "link": "https://korben.info/tinydroid-applis-android-50-mo.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-29T08:04:52.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/tinydroid-applis-android-50-mo/tinydroid-applis-android-50-mo-2-b0ac2bca.png",
+      "type": "blog"
+    },
+    {
+      "id": "cecb4a451298",
+      "title": "Unreal Tournament 99 revient dans le navigateur",
+      "description": "Project Tournament refait UT99 gratuitement, jouable sur ordinateur dans Chrome ou Edge avec WebGPU. Dans les fichiers de la version navigateur, 31 cartes d'époque, mais ni Phobos ni Coret.",
+      "link": "https://korben.info/remake-unreal-tournament-99.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-29T07:43:16.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_14949368130510340026_hu_9a16ea1b1bf33833.webp",
+      "type": "blog"
+    },
+    {
+      "id": "9b45426af033",
+      "title": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
+      "description": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos. Installation, commandes, et mon test qui montre pourquoi il vaut mieux chercher en anglais.",
+      "link": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-29T07:26:22.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle-1-a661e139.gif",
+      "type": "blog"
+    },
+    {
+      "id": "f4ffd6866773",
+      "title": "Pimp my harness : AGENTS.md, skills et hooks pour fiabiliser votre agent",
+      "description": "Votre agent a importé un repository dans un controller, cassé deux tests et laissé du lint rouge. Vous le corrigez mais la semaine suivante il recommence. Le problème n'est pas (seulement) le modèle : c'est aussi ce qu'il y a autour. Dans cet article, vous apprendrez comment cadrer votre agent pour sortir l'humain de la boucle.",
+      "link": "https://blog.octo.com/pimp-my-harness",
+      "pubDate": "2026-12-28T14:59:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "98c0ef6adc85",
+      "title": "Mario saute et c'est l'IA qui pilote",
+      "description": "Will Echols a glissé un réseau de neurones dans la mémoire de Super Mario Bros. en passant par les ports manette. Mario finit le monde 1-1 tout seul, sur émulateur.",
+      "link": "https://korben.info/reseaux-neurones-super-mario-bros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-28T13:04:39.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/reseaux-neurones-super-mario-bros/reseaux-neurones-super-mario-bros-2-8514b9bd.png",
+      "type": "blog"
+    },
+    {
+      "id": "f14c9205d8d2",
+      "title": "Shellvetica - La police qui répond à vos commandes Unix",
+      "description": "Tapez une commande et la police dessine la réponse. Shellvetica simule un petit Unix, et la démo s'essaie depuis une page web, sans rien installer.",
+      "link": "https://korben.info/shellvetica-unix-police-truetype.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-28T12:50:21.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/img/logo-small.svg",
+      "type": "blog"
+    },
+    {
       "id": "d3cd8bf42774",
       "title": "Windows 3.1 - Le code source a fuité",
       "description": "Un CD présenté comme le code source de Windows 3.1 pour OS/2 est en ligne. Des bidouilleurs l'ont déjà compilé, mais il reste sous copyright.",
