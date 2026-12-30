@@ -2,6 +2,141 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "e63ca92db9fb",
+      "title": "WinDroid - Remettez Windows 10 Mobile au fond de votre poche",
+      "description": "Une appli Android relance le vrai Windows 10 Mobile, sans root. Voici ce qu'il faut comme téléphone, et pourquoi n'y taper aucun mot de passe.",
+      "link": "https://korben.info/windroid-windows-10-mobile-android.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-30T08:32:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_3162504468293894000_hu_17020ba8487448e4.webp",
+      "type": "blog"
+    },
+    {
+      "id": "e30192ef99a5",
+      "title": "Neo98 - Windows 98 débarque enfin sur Mac",
+      "description": "Neo98 ouvre les programmes de Windows 98 au milieu des fenêtres de votre Mac, sans émuler un PC. Mais la version 0.2.43 refuse les CD français.",
+      "link": "https://korben.info/windows-98-mac-apple-silicon-neo98.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-30T08:29:42.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/windows-98-mac-apple-silicon-neo98/windows-98-mac-apple-silicon-neo98-2-731ad9fe.png",
+      "type": "blog"
+    },
+    {
+      "id": "34408cb1a35c",
+      "title": "Freenet 1.0 - Un web sans serveurs mais plus anonyme",
+      "description": "J'ai fait tourner un nœud Freenet 1.0.2 : les sites s'ouvrent sans hébergeur, mais les machines voisines voient votre IP. L'ancien réseau s'appelle Hyphanet.",
+      "link": "https://korben.info/freenet-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-30T08:08:09.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/freenet-1-0/freenet-1-0-2-623f9b1a.png",
+      "type": "blog"
+    },
+    {
+      "id": "6580637e8a5e",
+      "title": "Squarefoot - Le Tamagotchi GPS qui survivra à votre canapé",
+      "description": "Ce Tamagotchi GPS grandit quand vous explorez de nouveaux endroits. Et si vous restez au bureau ? D'après son code, il ne meurt pas, il attend.",
+      "link": "https://korben.info/squarefoot-tamagotchi-explorer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-30T06:09:02.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_5333355496173328223_hu_31ee06651de77230.webp",
+      "type": "blog"
+    },
+    {
+      "id": "43bddc31bf51",
+      "title": "iPhone - Les réglages de l'État allemand à copier (ou pas)",
+      "description": "L'État allemand confie des documents confidentiels à des iPhone du commerce, et la liste des réglages est publique. Voici ceux à reprendre et ceux à éviter.",
+      "link": "https://korben.info/iphone-bund-diensthandy.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-29T15:54:33.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/iphone-bund-diensthandy/iphone-bund-diensthandy-2-4dc82c9a.png",
+      "type": "blog"
+    },
+    {
+      "id": "1eab8ee28b10",
+      "title": "J'ai testé Stem Fission, l'IA qui vire la voix des chansons",
+      "description": "Stem Fission, le nouveau modèle de Meta, sépare la voix, la batterie, la basse et le reste d'un morceau. Dans mon petit test, v1-Small bat Demucs sur la voix, mais sans carte graphique, il est très lent.",
+      "link": "https://korben.info/stem-fission.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-29T13:39:41.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/stem-fission/stem-fission-2-c11e294c.png",
+      "type": "blog"
+    },
+    {
+      "id": "e961711cf92a",
+      "title": "Tailscale - Limitez votre agent IA à une seule machine",
+      "description": "Connecté avec votre compte, un agent IA passe pour vous sur votre réseau Tailscale. Voici comment n'y laisser qu'une machine et un port TCP à sa portée, règles essayées en labo sous Headscale.",
+      "link": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-29T13:25:21.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/tailscale-agents-ia-acces-reseau/tailscale-agents-ia-acces-reseau-2-e3d2a71a.png",
+      "type": "blog"
+    },
+    {
+      "id": "ec007a086a4e",
+      "title": "Linux man-pages - Le mainteneur s'arrête, faute de sous",
+      "description": "Alejandro Colomar suspend son travail sur Linux man-pages, sans date de retour. Vos pages de manuel restent en place, mais l'argent des sponsors ne suffit plus.",
+      "link": "https://korben.info/linux-man-pages-financement.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-29T13:00:27.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/linux-man-pages-financement/linux-man-pages-financement-2-a6a324eb.png",
+      "type": "blog"
+    },
+    {
+      "id": "52dce2996f14",
+      "title": "Combien coûte un robot ?",
+      "description": "Aspirateur, tondeuse, chien robot, humanoïde, da Vinci : les prix à connaître fin 2026, et ce que devient l'étiquette d'un robot chinois avec le port et la TVA.",
+      "link": "https://korben.info/combien-coute-un-robot.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-29T11:41:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/combien-coute-un-robot/combien-coute-un-robot-2-8c90a386.png",
+      "type": "blog"
+    },
+    {
       "id": "ff8720db88d4",
       "title": "Une antenne Starlink piratée en direct au 40C3",
       "description": "Deux étudiants ont piraté une antenne Starlink sans la toucher, via un accès réseau direct. La faille est corrigée depuis mars, mais vérifiez un kit resté longtemps éteint.",
@@ -74,6 +209,22 @@
         "Web"
       ],
       "image": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle-1-a661e139.gif",
+      "type": "blog"
+    },
+    {
+      "id": "90aec620be61",
+      "title": "Créer un Lexicon sur AT Proto",
+      "description": "Dans cette série d’articles, je vais tenter de documenter le développement d’une petite application sur AT Proto : vinylsky.app. J’avais envie de me redévelopper un outil pour ma collection de vinyles, ainsi que ma “Want List” ou “Wish List”. Et tant qu’à faire, autant utiliser mon repository AT Protocol sur Eurosky comme une base de données ! Cette première partie se concentre sur la création et la publication des Lexicons de ma future application.",
+      "link": "https://codeka.io/2026/12/29/publish-lexicon/",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "source": "Codeka (Julien Wittouck)",
+      "sourceUrl": "https://codeka.io/index.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "Cloud"
+      ],
+      "image": "https://codeka.io/2026/12/29/publish-lexicon/cover_hu_dacbbe04067a8099.png",
       "type": "blog"
     },
     {
