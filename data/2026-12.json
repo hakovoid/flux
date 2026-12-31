@@ -2,6 +2,36 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "da181cd37226",
+      "title": "FrostWire - Une IA aux commandes du client BitTorrent",
+      "description": "FrostWire sort un client BitTorrent en ligne de commande, avec un guide pour agents IA. Des idées d'usage, un essai avec Debian et la consigne à ne pas oublier.",
+      "link": "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-31T08:00:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_4863502959078308894_hu_fc484565bec26428.webp",
+      "type": "blog"
+    },
+    {
+      "id": "584c9d25cde7",
+      "title": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)",
+      "description": "ASUS liste 239 modèles de vieux portables concernés par une faille du pilote de touchpad, selon la version installée. Voici comment vérifier le vôtre.",
+      "link": "https://korben.info/asus-faille-touchpad-pilotes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-30T14:09:05.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/asus-faille-touchpad-pilotes/asus-faille-touchpad-pilotes-2-6ba79fe8.png",
+      "type": "blog"
+    },
+    {
       "id": "e63ca92db9fb",
       "title": "WinDroid - Remettez Windows 10 Mobile au fond de votre poche",
       "description": "Une appli Android relance le vrai Windows 10 Mobile, sans root. Voici ce qu'il faut comme téléphone, et pourquoi n'y taper aucun mot de passe.",
