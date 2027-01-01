@@ -2,6 +2,20 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "bd9980bea664",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "description": "",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "pubDate": "2026-12-30T00:00:00.000Z",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+      "type": "blog"
+    },
+    {
       "id": "2270658696fa",
       "title": "60 of our biggest announcements in 2026",
       "description": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",

@@ -2,6 +2,21 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "8b99b835dc4c",
+      "title": "PocketNT - De vrais logiciels Windows sur votre Android",
+      "description": "PocketNT lance LibreOffice, Firefox ou VS Code pour Windows sur Android, sans root. Voici ce qu'il faut comme téléphone, et ce qui coince encore.",
+      "link": "https://korben.info/pocketnt-windows-11-android-sans-root.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "pubDate": "2026-12-31T14:30:00.000Z",
+      "source": "Korben",
+      "sourceUrl": "https://korben.info/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://korben.info/maxresdefault_4177937162512526759_hu_40a2a5f0469276b2.webp",
+      "type": "blog"
+    },
+    {
       "id": "da181cd37226",
       "title": "FrostWire - Une IA aux commandes du client BitTorrent",
       "description": "FrostWire sort un client BitTorrent en ligne de commande, avec un guide pour agents IA. Des idées d'usage, un essai avec Debian et la consigne à ne pas oublier.",
@@ -15,6 +30,38 @@
       ],
       "image": "https://korben.info/maxresdefault_4863502959078308894_hu_fc484565bec26428.webp",
       "type": "blog"
+    },
+    {
+      "id": "588fbf2de116",
+      "title": "Et si on parlait domotique, console de salon, alarmes DIY et serveurs de fichiers ?",
+      "description": "Et si on parlait domotique, console de salon, alarmes DIY et serveurs de fichiers ? Et si je vous montrais comment j'ai mis en place, ou plutôt comment je vais mettre en place, mon propre serveur de streaming pour écouter ma musique ou regarder mes films sans devoir m'abonner à 10 services différents ou filer la totalité de mes données personnelles à des sociétés qui savent de moins en moins les conserver ?",
+      "link": "https://eventuallycoding.com/p/et-si-on-parlait-domotique-console-de-salon-alarmes-diy-et-serveurs-de-fichiers",
+      "pubDate": "2026-12-31T00:00:00.000Z",
+      "source": "EventuallyCoding",
+      "sourceUrl": "https://eventuallycoding.com/rss.xml",
+      "categories": [
+        "Programmation",
+        "IA"
+      ],
+      "image": "https://writizzy.b-cdn.net/blogs/3d2c312a-df80-4b93-b164-0dfd3902f0f8/1798722283856-73cl1dv.png?width=400",
+      "type": "blog"
+    },
+    {
+      "id": "21746645d290",
+      "title": "Rétrospective 2026 : l’année qui a ébranlé le dev",
+      "description": "Cette rétrospective 2026 revient sur une année qui n’a épargné personne : Tailwind licencie, SpaceX rachète Cursor, Cloudflare collectionne les pépites du web et npm passe sous les attaques. Entre SaaSpocalypse et agents IA, retour mois par mois sur douze mois qui ont redessiné les outils, les pratiques et le métier de développeur. Retrouvez toutes les notes et les liens de l'épisode sur cette page : https://double-slash.dev/podcasts/retro-2026/",
+      "link": "https://double-slash.dev/podcasts/retro-2026/",
+      "pubDate": "2026-12-31T00:00:00.000Z",
+      "source": "Double Slash",
+      "sourceUrl": "https://double-slash.dev/podcast-rss-feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://res.cloudinary.com/doubleslash/image/upload/v1798700306/episode/ART_149_a96trf.png",
+      "type": "podcast",
+      "audioUrl": "https://cdn.double-slash.dev/episodes/DS_149_retro26.mp3",
+      "duration": "5800"
     },
     {
       "id": "584c9d25cde7",

@@ -2,6 +2,36 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "60135369e873",
+      "title": "unkernel",
+      "description": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS. I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is…",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "pubDate": "2026-12-31T23:47:39.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c63b89b5cd01",
+      "title": "Grok 5 and River-1-Base",
+      "description": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5. Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and…",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "pubDate": "2026-12-31T23:33:36.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
+      "type": "blog"
+    },
+    {
       "id": "739fd312b28e",
       "title": "Quoting Helen Toner",
       "description": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner, responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics, gemini, google, generative-ai, ai, llms",
